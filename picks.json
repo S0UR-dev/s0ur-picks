@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:57:48.195Z",
+  "updatedAt": "2026-12-09T20:15:42.522Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 41,
@@ -565,6 +565,143 @@
         "Underdog 2.5"
       ],
       "postedAt": "2026-12-09T14:00:40.781000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Nick Paul",
+      "side": "UNDER",
+      "line": 2,
+      "stat": "Hits",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 63,
+      "needsPct": 54.2,
+      "opponent": "DAL",
+      "otherLines": [
+        "PrizePicks 2",
+        "Sleeper 1.5"
+      ],
+      "postedAt": "2026-12-09T19:00:17.647000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Jared McCain",
+      "side": "OVER",
+      "line": 2.5,
+      "stat": "Rebounds",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "PHX",
+      "otherLines": [
+        "PrizePicks 2.5",
+        "Underdog 2.5"
+      ],
+      "postedAt": "2026-12-09T19:00:17.647000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Quinton Byfield",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "SJ",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-09T19:00:17.647000+00:00"
+    },
+    {
+      "league": "CBB",
+      "player": "Elliot Cadeau",
+      "side": "OVER",
+      "line": 7.5,
+      "stat": "Assists",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 58,
+      "needsPct": 50.8,
+      "opponent": "RUTG",
+      "otherLines": [
+        "Dabble 8.5",
+        "Underdog 7.5"
+      ],
+      "postedAt": "2026-12-09T19:00:17.647000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Darnell Nurse",
+      "side": "UNDER",
+      "line": 2,
+      "stat": "Hits",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "LA",
+      "otherLines": [
+        "PrizePicks 2"
+      ],
+      "postedAt": "2026-12-09T19:00:17.647000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Zion Williamson",
+      "side": "UNDER",
+      "line": 3.5,
+      "stat": "Assists",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "BKN",
+      "otherLines": [
+        "Dabble 3.5",
+        "PrizePicks 3.5",
+        "Underdog 3.5"
+      ],
+      "postedAt": "2026-12-09T19:00:17.647000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Jaime Jaquez Jr.",
+      "side": "UNDER",
+      "line": 1.5,
+      "stat": "3-Pointers",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "TOR",
+      "otherLines": [
+        "Dabble 1.5",
+        "PrizePicks 1.5",
+        "Underdog 1.5"
+      ],
+      "postedAt": "2026-12-09T19:00:17.647000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Mikko Rantanen",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "TOR",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-09T19:00:17.647000+00:00"
     }
   ]
 }

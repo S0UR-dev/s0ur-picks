@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T14:56:01.566Z",
+  "updatedAt": "2026-12-09T16:44:14.993Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 34,
-    "losses": 7,
-    "pct": 83,
-    "units": "+7.0u"
+    "wins": 41,
+    "losses": 10,
+    "pct": 80,
+    "units": "+6.6u"
   },
   "moneyline": [
     {
@@ -249,6 +249,115 @@
         }
       ],
       "postedAt": "2026-12-08T21:00:07.762000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "Los Angeles Kings",
+      "opponent": "San Jose Sharks",
+      "winPct": 66,
+      "time": null,
+      "gameAt": "2026-12-10T02:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 67,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 66,
+          "best": true,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 67,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-09T15:00:07.544000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "Dallas Stars",
+      "opponent": "Toronto Maple Leafs",
+      "winPct": 64,
+      "time": null,
+      "gameAt": "2026-12-10T00:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 64,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 65,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 65,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-09T15:00:07.544000+00:00"
+    },
+    {
+      "league": "TEN",
+      "team": "Martin Landaluce",
+      "opponent": "Joel Josef Schwaerzler",
+      "winPct": 63,
+      "time": null,
+      "gameAt": "2026-12-09T20:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 64,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-09T15:00:07.544000+00:00"
+    },
+    {
+      "league": "SOC",
+      "team": "Southampton",
+      "opponent": "Burnley",
+      "winPct": 58,
+      "time": null,
+      "gameAt": "2026-12-09T20:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 60,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-09T15:00:07.544000+00:00"
+    },
+    {
+      "league": "TEN",
+      "team": "Rei Sakamoto",
+      "opponent": "Jan Kumstat",
+      "winPct": 61,
+      "time": null,
+      "gameAt": "2026-12-09T15:10:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 60.9,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-09T15:00:07.544000+00:00"
     }
   ],
   "props": [

@@ -5,7 +5,7 @@
 // Player props look like:
 //   "SOC **Nicolas Jackson** OVER 2.5 Shots · Underdog · **HIGH**"
 //   "57% to win, needs 49.0% · vs another site's price · Dabble 2.5"
-const clean = (s) => s.replace(/<t:(\d+)(?::\w)?>/g, (_, n) => `@${n}`).replace(/\*\*|__|`/g, '').replace(/^>\s*/, '').trim();
+const clean = (s) => s.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/<t:(\d+)(?::\w)?>/g, (_, n) => `@${n}`).replace(/\*\*|__|`/g, '').replace(/^>\s*/, '').trim();
 const LEAGUE = /^\s*`?\s*\[?([A-Z]{2,5})\]?`?\s+/;
 
 export function parseMoneyline(text) {
@@ -23,7 +23,8 @@ export function parseMoneyline(text) {
       for (const part of next.replace(/^>\s*/, '').split('·')) {
         const best = /\*\*/.test(part);
         const pm = clean(part).match(/^(.+?)\s+(\d+(?:\.\d+)?)¢$/);
-        if (pm) pick.prices.push({ venue: pm[1].trim(), cents: Number(pm[2]), best });
+        const link = part.match(/\]\((https?:\/\/[^)\s]+)\)/);
+        if (pm) pick.prices.push({ venue: pm[1].trim(), cents: Number(pm[2]), best, url: link ? link[1] : null });
       }
       i++;
     }

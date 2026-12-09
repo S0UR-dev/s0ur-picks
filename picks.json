@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:07:46.825Z",
+  "updatedAt": "2026-12-09T14:56:01.566Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 34,
@@ -318,6 +318,144 @@
         "PrizePicks 11.5"
       ],
       "postedAt": "2026-12-08T19:00:09.987000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Bryce Young",
+      "side": "OVER",
+      "line": 0.5,
+      "stat": "Rush yards",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 66,
+      "needsPct": 51,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 2.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-09T14:00:40.781000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Eli Raridon",
+      "side": "UNDER",
+      "line": 3.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 59,
+      "needsPct": 51,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 3",
+        "Underdog 3.5"
+      ],
+      "postedAt": "2026-12-09T14:00:40.781000+00:00"
+    },
+    {
+      "league": "MMA",
+      "player": "Alex Pereira",
+      "side": "UNDER",
+      "line": 33.5,
+      "stat": "Significant strikes",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 62,
+      "needsPct": 53.5,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 30.5",
+        "Underdog 33.5"
+      ],
+      "postedAt": "2026-12-09T14:00:40.781000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Mack Hollins",
+      "side": "UNDER",
+      "line": 4.5,
+      "stat": "Targets",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 62,
+      "needsPct": 54.2,
+      "opponent": "MIN",
+      "otherLines": [
+        "PrizePicks 4.5",
+        "Underdog 3.5"
+      ],
+      "postedAt": "2026-12-09T14:00:40.781000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Hunter Henry",
+      "side": "UNDER",
+      "line": 5,
+      "stat": "Targets",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 62,
+      "needsPct": 54.2,
+      "opponent": "MIN",
+      "otherLines": [
+        "PrizePicks 5",
+        "Underdog 4.5"
+      ],
+      "postedAt": "2026-12-09T14:00:40.781000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Grant Williams",
+      "side": "UNDER",
+      "line": 1.5,
+      "stat": "3-Pointers",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "NYK",
+      "otherLines": [
+        "Dabble 1.5",
+        "PrizePicks 1.5",
+        "Underdog 1.5"
+      ],
+      "postedAt": "2026-12-09T14:00:40.781000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Pelle Larsson",
+      "side": "UNDER",
+      "line": 1.5,
+      "stat": "3-Pointers",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "CLE",
+      "otherLines": [
+        "Dabble 1.5",
+        "PrizePicks 1.5",
+        "Underdog 1.5"
+      ],
+      "postedAt": "2026-12-09T14:00:40.781000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Klay Thompson",
+      "side": "UNDER",
+      "line": 2.5,
+      "stat": "Assists",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "CLE",
+      "otherLines": [
+        "PrizePicks 2.5",
+        "Underdog 2.5"
+      ],
+      "postedAt": "2026-12-09T14:00:40.781000+00:00"
     }
   ]
 }

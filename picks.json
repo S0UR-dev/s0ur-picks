@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:05:07.772Z",
+  "updatedAt": "2026-12-09T13:07:46.825Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 34,
@@ -15,7 +15,26 @@
       "winPct": 77,
       "time": null,
       "gameAt": "2026-12-09T00:00:00.000Z",
-      "prices": [],
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 77,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 76,
+          "best": true,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 77,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
       "postedAt": "2026-12-08T15:00:07.459000+00:00"
     },
     {
@@ -25,7 +44,26 @@
       "winPct": 67,
       "time": null,
       "gameAt": "2026-12-09T00:30:00.000Z",
-      "prices": [],
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 68,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 67,
+          "best": true,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 68,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
       "postedAt": "2026-12-08T15:00:07.459000+00:00"
     },
     {
@@ -35,7 +73,26 @@
       "winPct": 76,
       "time": null,
       "gameAt": "2026-12-09T02:30:00.000Z",
-      "prices": [],
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 76,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 77,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 76,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
       "postedAt": "2026-12-08T15:00:07.459000+00:00"
     },
     {
@@ -45,7 +102,14 @@
       "winPct": 67,
       "time": null,
       "gameAt": "2026-12-08T20:00:00.000Z",
-      "prices": [],
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 69,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        }
+      ],
       "postedAt": "2026-12-08T15:00:07.459000+00:00"
     },
     {
@@ -55,7 +119,14 @@
       "winPct": 60,
       "time": null,
       "gameAt": "2026-12-08T19:45:00.000Z",
-      "prices": [],
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 60.9,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        }
+      ],
       "postedAt": "2026-12-08T15:00:07.459000+00:00"
     },
     {
@@ -65,7 +136,26 @@
       "winPct": 63,
       "time": null,
       "gameAt": "2026-12-09T00:00:00.000Z",
-      "prices": [],
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 64,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 65,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 65,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
       "postedAt": "2026-12-08T15:00:07.459000+00:00"
     },
     {
@@ -75,7 +165,14 @@
       "winPct": 86,
       "time": null,
       "gameAt": "2026-12-09T00:00:00.000Z",
-      "prices": [],
+      "prices": [
+        {
+          "venue": "Polymarket US",
+          "cents": 85,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
       "postedAt": "2026-12-08T21:00:07.762000+00:00"
     },
     {
@@ -85,7 +182,14 @@
       "winPct": 85,
       "time": null,
       "gameAt": "2026-12-09T02:00:00.000Z",
-      "prices": [],
+      "prices": [
+        {
+          "venue": "Polymarket US",
+          "cents": 85,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
       "postedAt": "2026-12-08T21:00:07.762000+00:00"
     },
     {
@@ -95,7 +199,26 @@
       "winPct": 59,
       "time": null,
       "gameAt": "2026-12-09T01:00:00.000Z",
-      "prices": [],
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 60,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 60,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 60,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
       "postedAt": "2026-12-08T21:00:07.762000+00:00"
     },
     {
@@ -105,7 +228,26 @@
       "winPct": 55,
       "time": null,
       "gameAt": "2026-12-09T00:00:00.000Z",
-      "prices": [],
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 56,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 56,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 56,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
       "postedAt": "2026-12-08T21:00:07.762000+00:00"
     }
   ],

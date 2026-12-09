@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T20:15:42.522Z",
+  "updatedAt": "2026-12-09T21:41:17.457Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 41,
-    "losses": 10,
-    "pct": 80,
-    "units": "+6.6u"
+    "losses": 11,
+    "pct": 79,
+    "units": "+5.6u"
   },
   "moneyline": [
     {
@@ -358,6 +358,62 @@
         }
       ],
       "postedAt": "2026-12-09T15:00:07.544000+00:00"
+    },
+    {
+      "league": "CBB",
+      "team": "Southern Illinois Salukis",
+      "opponent": "Southeast Missouri State Redhawks",
+      "winPct": 85,
+      "time": null,
+      "gameAt": "2026-12-10T01:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket US",
+          "cents": 85,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-09T21:00:10.677000+00:00"
+    },
+    {
+      "league": "CBB",
+      "team": "Kansas City Roos",
+      "opponent": "Eastern Illinois Panthers",
+      "winPct": 85,
+      "time": null,
+      "gameAt": "2026-12-09T23:30:00.000Z",
+      "prices": [],
+      "postedAt": "2026-12-09T21:00:10.677000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "New Jersey Devils",
+      "opponent": "Detroit Red Wings",
+      "winPct": 63,
+      "time": null,
+      "gameAt": "2026-12-10T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 64,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 64,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 64,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-09T21:00:10.677000+00:00"
     }
   ],
   "props": [

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:38:34.230Z",
+  "updatedAt": "2026-12-10T19:20:05.777Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 47,
@@ -661,6 +661,23 @@
         "Dabble 13.5"
       ],
       "postedAt": "2026-12-10T14:00:16.792000+00:00"
+    },
+    {
+      "league": "CBB",
+      "player": "Tre Singleton",
+      "side": "UNDER",
+      "line": 26.5,
+      "stat": "Pts+Reb+Ast",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 63,
+      "needsPct": 54.2,
+      "opponent": "IOWA",
+      "otherLines": [
+        "Dabble 24.5",
+        "PrizePicks 26.5"
+      ],
+      "postedAt": "2026-12-10T19:00:14.314000+00:00"
     }
   ]
 }

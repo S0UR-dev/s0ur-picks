@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:41:17.457Z",
+  "updatedAt": "2026-12-10T14:54:29.685Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 41,
@@ -8,248 +8,6 @@
     "units": "+5.6u"
   },
   "moneyline": [
-    {
-      "league": "NHL",
-      "team": "Carolina Hurricanes",
-      "opponent": "New York Rangers",
-      "winPct": 77,
-      "time": null,
-      "gameAt": "2026-12-09T00:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 77,
-          "best": false,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 76,
-          "best": true,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 77,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-08T15:00:07.459000+00:00"
-    },
-    {
-      "league": "NHL",
-      "team": "Pittsburgh Penguins",
-      "opponent": "Chicago Blackhawks",
-      "winPct": 67,
-      "time": null,
-      "gameAt": "2026-12-09T00:30:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 68,
-          "best": false,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 67,
-          "best": true,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 68,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-08T15:00:07.459000+00:00"
-    },
-    {
-      "league": "NBA",
-      "team": "San Antonio Spurs",
-      "opponent": "Memphis Grizzlies",
-      "winPct": 76,
-      "time": null,
-      "gameAt": "2026-12-09T02:30:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 76,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 77,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 76,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-08T15:00:07.459000+00:00"
-    },
-    {
-      "league": "SOC",
-      "team": "Birmingham City",
-      "opponent": "Watford",
-      "winPct": 67,
-      "time": null,
-      "gameAt": "2026-12-08T20:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 69,
-          "best": false,
-          "url": "https://polymarket.com?via=yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-08T15:00:07.459000+00:00"
-    },
-    {
-      "league": "SOC",
-      "team": "Swansea City",
-      "opponent": "Bolton Wanderers",
-      "winPct": 60,
-      "time": null,
-      "gameAt": "2026-12-08T19:45:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 60.9,
-          "best": false,
-          "url": "https://polymarket.com?via=yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-08T15:00:07.459000+00:00"
-    },
-    {
-      "league": "NBA",
-      "team": "Boston Celtics",
-      "opponent": "Atlanta Hawks",
-      "winPct": 63,
-      "time": null,
-      "gameAt": "2026-12-09T00:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 64,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 65,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 65,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-08T15:00:07.459000+00:00"
-    },
-    {
-      "league": "CBB",
-      "team": "Cornell Big Red",
-      "opponent": "UAlbany Great Danes",
-      "winPct": 86,
-      "time": null,
-      "gameAt": "2026-12-09T00:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket US",
-          "cents": 85,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-08T21:00:07.762000+00:00"
-    },
-    {
-      "league": "CBB",
-      "team": "Colorado State Rams",
-      "opponent": "Queens University Royals",
-      "winPct": 85,
-      "time": null,
-      "gameAt": "2026-12-09T02:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket US",
-          "cents": 85,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-08T21:00:07.762000+00:00"
-    },
-    {
-      "league": "NHL",
-      "team": "Minnesota Wild",
-      "opponent": "Edmonton Oilers",
-      "winPct": 59,
-      "time": null,
-      "gameAt": "2026-12-09T01:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 60,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 60,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 60,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-08T21:00:07.762000+00:00"
-    },
-    {
-      "league": "NHL",
-      "team": "Florida Panthers",
-      "opponent": "Boston Bruins",
-      "winPct": 55,
-      "time": null,
-      "gameAt": "2026-12-09T00:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 56,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 56,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 56,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-08T21:00:07.762000+00:00"
-    },
     {
       "league": "NHL",
       "team": "Los Angeles Kings",
@@ -417,73 +175,6 @@
     }
   ],
   "props": [
-    {
-      "league": "SOC",
-      "player": "Nicolas Jackson",
-      "side": "OVER",
-      "line": 2.5,
-      "stat": "Shots",
-      "book": "Underdog",
-      "confidence": "HIGH",
-      "winPct": 57,
-      "needsPct": 49,
-      "opponent": null,
-      "otherLines": [
-        "Dabble 2.5"
-      ],
-      "postedAt": "2026-12-08T14:00:06.986000+00:00"
-    },
-    {
-      "league": "NHL",
-      "player": "Cale Makar",
-      "side": "UNDER",
-      "line": 0.5,
-      "stat": "Plus/minus",
-      "book": "PrizePicks",
-      "confidence": "HIGH",
-      "winPct": 61,
-      "needsPct": 54.2,
-      "opponent": "STL",
-      "otherLines": [
-        "PrizePicks 0.5",
-        "Underdog 0.5"
-      ],
-      "postedAt": "2026-12-08T19:00:09.987000+00:00"
-    },
-    {
-      "league": "NHL",
-      "player": "Tyler Kleven",
-      "side": "UNDER",
-      "line": 0.5,
-      "stat": "Plus/minus",
-      "book": "PrizePicks",
-      "confidence": "HIGH",
-      "winPct": 60,
-      "needsPct": 54.2,
-      "opponent": "ANA",
-      "otherLines": [
-        "PrizePicks 0.5",
-        "Underdog 0.5"
-      ],
-      "postedAt": "2026-12-08T19:00:09.987000+00:00"
-    },
-    {
-      "league": "NHL",
-      "player": "Aleksander Barkov",
-      "side": "UNDER",
-      "line": 10.5,
-      "stat": "Faceoffs won",
-      "book": "Sleeper",
-      "confidence": "MEDIUM",
-      "winPct": 60,
-      "needsPct": 52.6,
-      "opponent": "BOS",
-      "otherLines": [
-        "Dabble 9.5",
-        "PrizePicks 11.5"
-      ],
-      "postedAt": "2026-12-08T19:00:09.987000+00:00"
-    },
     {
       "league": "NFL",
       "player": "Bryce Young",
@@ -758,6 +449,56 @@
         "Underdog 0.5"
       ],
       "postedAt": "2026-12-09T19:00:17.647000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Cole Hutson",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "SEA",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-10T14:00:16.792000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Jack St. Ivany",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "SEA",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-10T14:00:16.792000+00:00"
+    },
+    {
+      "league": "TEN",
+      "player": "Jan Kumstat",
+      "side": "OVER",
+      "line": 12.5,
+      "stat": "Aces",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 57,
+      "needsPct": 51,
+      "opponent": "Moise Kouame",
+      "otherLines": [
+        "Dabble 13.5"
+      ],
+      "postedAt": "2026-12-10T14:00:16.792000+00:00"
     }
   ]
 }

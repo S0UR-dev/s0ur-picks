@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:51:42.212Z",
+  "updatedAt": "2026-12-10T22:17:29.918Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 47,
@@ -334,6 +334,156 @@
         }
       ],
       "postedAt": "2026-12-10T15:00:12.650000+00:00"
+    },
+    {
+      "league": "NBA",
+      "team": "Orlando Magic",
+      "opponent": "Chicago Bulls",
+      "winPct": 73,
+      "time": null,
+      "gameAt": "2026-12-11T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 76,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 74,
+          "best": true,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 75,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-10T21:00:10.502000+00:00"
+    },
+    {
+      "league": "CBB",
+      "team": "Austin Peay Governors",
+      "opponent": "Air Force Falcons",
+      "winPct": 76,
+      "time": null,
+      "gameAt": "2026-12-11T01:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket US",
+          "cents": 76,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-10T21:00:10.502000+00:00"
+    },
+    {
+      "league": "NBA",
+      "team": "Los Angeles Lakers",
+      "opponent": "Utah Jazz",
+      "winPct": 68,
+      "time": null,
+      "gameAt": "2026-12-11T03:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 69,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 70,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 69,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-10T21:00:10.502000+00:00"
+    },
+    {
+      "league": "CBB",
+      "team": "Merrimack Warriors",
+      "opponent": "Vermont Catamounts",
+      "winPct": 65,
+      "time": null,
+      "gameAt": "2026-12-11T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket US",
+          "cents": 66,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-10T21:00:10.502000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "Washington Capitals",
+      "opponent": "Seattle Kraken",
+      "winPct": 65,
+      "time": null,
+      "gameAt": "2026-12-11T02:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 65,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 64,
+          "best": true,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 65,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-10T21:00:10.502000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "Tampa Bay Lightning",
+      "opponent": "Boston Bruins",
+      "winPct": 60,
+      "time": null,
+      "gameAt": "2026-12-11T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 60.9,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 60.9,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 61,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-10T21:00:10.502000+00:00"
     }
   ],
   "props": [

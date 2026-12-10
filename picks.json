@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T14:54:29.685Z",
+  "updatedAt": "2026-12-10T16:38:34.230Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 41,
-    "losses": 11,
-    "pct": 79,
-    "units": "+5.6u"
+    "wins": 47,
+    "losses": 12,
+    "pct": 80,
+    "units": "+7.0u"
   },
   "moneyline": [
     {
@@ -172,6 +172,168 @@
         }
       ],
       "postedAt": "2026-12-09T21:00:10.677000+00:00"
+    },
+    {
+      "league": "NBA",
+      "team": "Minnesota Timberwolves",
+      "opponent": "Sacramento Kings",
+      "winPct": 79,
+      "time": null,
+      "gameAt": "2026-12-11T03:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 78,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 79,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 79,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-10T15:00:12.650000+00:00"
+    },
+    {
+      "league": "NBA",
+      "team": "Houston Rockets",
+      "opponent": "LA Clippers",
+      "winPct": 79,
+      "time": null,
+      "gameAt": "2026-12-11T03:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 78,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 79,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 79,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-10T15:00:12.650000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "Nashville Predators",
+      "opponent": "Vancouver Canucks",
+      "winPct": 72,
+      "time": null,
+      "gameAt": "2026-12-11T02:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 73,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 72,
+          "best": true,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 73,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-10T15:00:12.650000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "Winnipeg Jets",
+      "opponent": "Chicago Blackhawks",
+      "winPct": 67,
+      "time": null,
+      "gameAt": "2026-12-11T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 68,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 68.1,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 68,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-10T15:00:12.650000+00:00"
+    },
+    {
+      "league": "NFL",
+      "team": "Minnesota Vikings",
+      "opponent": "New England Patriots",
+      "winPct": 68,
+      "time": null,
+      "gameAt": "2026-12-11T01:15:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 68.1,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 68.1,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 67.5,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-10T15:00:12.650000+00:00"
+    },
+    {
+      "league": "TEN",
+      "team": "Federico Cina",
+      "opponent": "Joel Josef Schwaerzler",
+      "winPct": 65,
+      "time": null,
+      "gameAt": "2026-12-10T18:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 65,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-10T15:00:12.650000+00:00"
     }
   ],
   "props": [

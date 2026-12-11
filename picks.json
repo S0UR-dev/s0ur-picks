@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:32:05.629Z",
+  "updatedAt": "2026-12-11T19:16:16.379Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 53,
@@ -640,6 +640,103 @@
         "PrizePicks 4"
       ],
       "postedAt": "2026-12-11T14:00:20.283000+00:00"
+    },
+    {
+      "league": "SOC",
+      "player": "Rio Ngumoha",
+      "side": "OVER",
+      "line": 2.5,
+      "stat": "Shots",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 53,
+      "needsPct": 46.3,
+      "opponent": "LEEDS",
+      "otherLines": [
+        "Dabble 2.5"
+      ],
+      "postedAt": "2026-12-11T19:00:17.881000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Jayson Tatum",
+      "side": "OVER",
+      "line": 5,
+      "stat": "FT attempts",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "SAS",
+      "otherLines": [
+        "Dabble 5.5",
+        "PrizePicks 5"
+      ],
+      "postedAt": "2026-12-11T19:00:17.881000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Cade Otton",
+      "side": "UNDER",
+      "line": 4.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 56,
+      "needsPct": 50.8,
+      "opponent": "BAL",
+      "otherLines": [
+        "Underdog 4.5"
+      ],
+      "postedAt": "2026-12-11T19:00:17.881000+00:00"
+    },
+    {
+      "league": "SOC",
+      "player": "Daniel Heuer Fernandes",
+      "side": "OVER",
+      "line": 2.5,
+      "stat": "Saves",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 55,
+      "needsPct": 49.8,
+      "opponent": "S04",
+      "otherLines": [
+        "Dabble 2.5"
+      ],
+      "postedAt": "2026-12-11T19:00:17.881000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Brock Bowers",
+      "side": "OVER",
+      "line": 7.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 55,
+      "needsPct": 49.8,
+      "opponent": "LAC",
+      "otherLines": [
+        "Underdog 7.5"
+      ],
+      "postedAt": "2026-12-11T19:00:17.881000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Blake Corum",
+      "side": "UNDER",
+      "line": 3.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 56,
+      "needsPct": 51,
+      "opponent": "SF",
+      "otherLines": [
+        "Underdog 3.5"
+      ],
+      "postedAt": "2026-12-11T19:00:17.881000+00:00"
     }
   ]
 }

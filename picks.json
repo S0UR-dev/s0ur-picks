@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T14:48:54.075Z",
+  "updatedAt": "2026-12-11T16:32:05.629Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 47,
-    "losses": 12,
-    "pct": 80,
-    "units": "+7.0u"
+    "wins": 53,
+    "losses": 18,
+    "pct": 75,
+    "units": "+3.4u"
   },
   "moneyline": [
     {
@@ -319,6 +319,127 @@
         }
       ],
       "postedAt": "2026-12-10T21:00:10.502000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "Carolina Hurricanes",
+      "opponent": "New York Islanders",
+      "winPct": 78,
+      "time": null,
+      "gameAt": "2026-12-12T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 79,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 79,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 79,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-11T15:00:05.214000+00:00"
+    },
+    {
+      "league": "TEN",
+      "team": "Martin Landaluce",
+      "opponent": "Federico Cina",
+      "winPct": 70,
+      "time": null,
+      "gameAt": "2026-12-11T18:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 70,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-11T15:00:05.214000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "Philadelphia Flyers",
+      "opponent": "Calgary Flames",
+      "winPct": 64,
+      "time": null,
+      "gameAt": "2026-12-12T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 65,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 64,
+          "best": true,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 65,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-11T15:00:05.214000+00:00"
+    },
+    {
+      "league": "TEN",
+      "team": "Darwin Blanch",
+      "opponent": "Joel Josef Schwaerzler",
+      "winPct": 61,
+      "time": null,
+      "gameAt": "2026-12-11T20:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 60.9,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-11T15:00:05.214000+00:00"
+    },
+    {
+      "league": "NBA",
+      "team": "San Antonio Spurs",
+      "opponent": "Boston Celtics",
+      "winPct": 54,
+      "time": null,
+      "gameAt": "2026-12-12T01:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 53.9,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 53.9,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 54,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-11T15:00:05.214000+00:00"
     }
   ],
   "props": [

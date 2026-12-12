@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:37:26.496Z",
+  "updatedAt": "2026-12-12T19:04:13.784Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 59,
@@ -722,6 +722,139 @@
         "Splash 1.5"
       ],
       "postedAt": "2026-12-12T14:00:14.986000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Rashod Bateman",
+      "side": "UNDER",
+      "line": 4.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 75,
+      "needsPct": 63.6,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 3",
+        "Underdog 4.5"
+      ],
+      "postedAt": "2026-12-12T19:01:07.716000+00:00"
+    },
+    {
+      "league": "MMA",
+      "player": "Jacqueline Cavalcanti",
+      "side": "OVER",
+      "line": 44.5,
+      "stat": "Significant strikes",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 63,
+      "needsPct": 53.5,
+      "opponent": "Michelle Montague",
+      "otherLines": [
+        "Dabble 48.5",
+        "Underdog 44.5"
+      ],
+      "postedAt": "2026-12-12T19:01:07.716000+00:00"
+    },
+    {
+      "league": "CBB",
+      "player": "Elliot Cadeau",
+      "side": "OVER",
+      "line": 7.5,
+      "stat": "Assists",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 58,
+      "needsPct": 49,
+      "opponent": "NW",
+      "otherLines": [
+        "Dabble 8.5"
+      ],
+      "postedAt": "2026-12-12T19:01:07.716000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Dylan Sampson",
+      "side": "OVER",
+      "line": 3.5,
+      "stat": "Targets",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 62,
+      "needsPct": 54.2,
+      "opponent": "ATL",
+      "otherLines": [
+        "PrizePicks 3.5",
+        "Underdog 4.5"
+      ],
+      "postedAt": "2026-12-12T19:01:07.716000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Joel Eriksson Ek",
+      "side": "UNDER",
+      "line": 9.5,
+      "stat": "Faceoffs won",
+      "book": "Sleeper",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 52.1,
+      "opponent": "WPG",
+      "otherLines": [
+        "Dabble 8.5"
+      ],
+      "postedAt": "2026-12-12T19:01:07.716000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Savion Williams",
+      "side": "OVER",
+      "line": 2,
+      "stat": "Targets",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 62,
+      "needsPct": 54.2,
+      "opponent": "BUF",
+      "otherLines": [
+        "PrizePicks 2",
+        "Underdog 2.5"
+      ],
+      "postedAt": "2026-12-12T19:01:07.716000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Cooper Kupp",
+      "side": "OVER",
+      "line": 3,
+      "stat": "Targets",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "NYG",
+      "otherLines": [
+        "PrizePicks 3",
+        "Underdog 3.5"
+      ],
+      "postedAt": "2026-12-12T19:01:07.716000+00:00"
+    },
+    {
+      "league": "SOC",
+      "player": "Abde Ezzalzouli",
+      "side": "OVER",
+      "line": 2.5,
+      "stat": "Shots",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 60,
+      "needsPct": 53.5,
+      "opponent": "RAC",
+      "otherLines": [
+        "Dabble 3"
+      ],
+      "postedAt": "2026-12-12T19:01:07.716000+00:00"
     }
   ]
 }

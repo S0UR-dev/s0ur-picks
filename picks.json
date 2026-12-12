@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T14:26:22.575Z",
+  "updatedAt": "2026-12-12T15:37:26.496Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 53,
-    "losses": 18,
-    "pct": 75,
-    "units": "+3.4u"
+    "wins": 59,
+    "losses": 21,
+    "pct": 74,
+    "units": "+2.5u"
   },
   "moneyline": [
     {
@@ -220,6 +220,149 @@
         }
       ],
       "postedAt": "2026-12-11T21:00:07.179000+00:00"
+    },
+    {
+      "league": "SOC",
+      "team": "Barcelona",
+      "opponent": "Málaga",
+      "winPct": 84,
+      "time": null,
+      "gameAt": "2026-12-12T17:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 86,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-12T15:00:07.767000+00:00"
+    },
+    {
+      "league": "NBA",
+      "team": "Memphis Grizzlies",
+      "opponent": "Milwaukee Bucks",
+      "winPct": 76,
+      "time": null,
+      "gameAt": "2026-12-12T22:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 76,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 77,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 76,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-12T15:00:07.767000+00:00"
+    },
+    {
+      "league": "SOC",
+      "team": "Paris Saint-Germain",
+      "opponent": "Paris FC",
+      "winPct": 64,
+      "time": null,
+      "gameAt": "2026-12-12T16:15:00.000Z",
+      "prices": [],
+      "postedAt": "2026-12-12T15:00:07.767000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "Minnesota Wild",
+      "opponent": "Winnipeg Jets",
+      "winPct": 66,
+      "time": null,
+      "gameAt": "2026-12-12T20:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 66,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 66,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 66,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-12T15:00:07.767000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "Utah Mammoth",
+      "opponent": "Chicago Blackhawks",
+      "winPct": 67,
+      "time": null,
+      "gameAt": "2026-12-13T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 66,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 67,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 67,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-12T15:00:07.767000+00:00"
+    },
+    {
+      "league": "NBA",
+      "team": "Denver Nuggets",
+      "opponent": "Utah Jazz",
+      "winPct": 67,
+      "time": null,
+      "gameAt": "2026-12-13T02:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 66,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 67,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 67,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-12T15:00:07.767000+00:00"
     }
   ],
   "props": [

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:41:31.899Z",
+  "updatedAt": "2026-12-13T19:04:54.990Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 70,
@@ -845,6 +845,90 @@
         "Underdog 0.75"
       ],
       "postedAt": "2026-12-13T14:01:19.304000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Judd Caulfield",
+      "side": "UNDER",
+      "line": 3.5,
+      "stat": "Hits",
+      "book": "Sleeper",
+      "confidence": "HIGH",
+      "winPct": 68,
+      "needsPct": 58.8,
+      "opponent": "TOR",
+      "otherLines": [
+        "Dabble 2.5",
+        "Sleeper 3.5"
+      ],
+      "postedAt": "2026-12-13T19:00:39.216000+00:00"
+    },
+    {
+      "league": "SOC",
+      "player": "Thibaut Courtois",
+      "side": "OVER",
+      "line": 1.5,
+      "stat": "Saves",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 63,
+      "needsPct": 53.5,
+      "opponent": "OSA",
+      "otherLines": [
+        "Dabble 2"
+      ],
+      "postedAt": "2026-12-13T19:00:39.216000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Jayson Tatum",
+      "side": "UNDER",
+      "line": 22.5,
+      "stat": "FG attempts",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "BKN",
+      "otherLines": [
+        "Dabble 20.5",
+        "PrizePicks 22.5"
+      ],
+      "postedAt": "2026-12-13T19:00:39.216000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Buddy Hield",
+      "side": "UNDER",
+      "line": 6.5,
+      "stat": "3-Pt attempts",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "HOU",
+      "otherLines": [
+        "Dabble 6",
+        "PrizePicks 6.5"
+      ],
+      "postedAt": "2026-12-13T19:00:39.216000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Daniss Jenkins",
+      "side": "OVER",
+      "line": 5,
+      "stat": "FG made",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "IND",
+      "otherLines": [
+        "Dabble 5.5",
+        "PrizePicks 5"
+      ],
+      "postedAt": "2026-12-13T19:00:39.216000+00:00"
     }
   ]
 }

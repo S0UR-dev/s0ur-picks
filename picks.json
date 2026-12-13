@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T14:27:02.840Z",
+  "updatedAt": "2026-12-13T15:41:31.899Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 61,
-    "losses": 21,
-    "pct": 74,
-    "units": "+3.3u"
+    "wins": 70,
+    "losses": 22,
+    "pct": 76,
+    "units": "+6.3u"
   },
   "moneyline": [
     {
@@ -288,6 +288,161 @@
         }
       ],
       "postedAt": "2026-12-12T21:00:12.904000+00:00"
+    },
+    {
+      "league": "NFL",
+      "team": "Detroit Lions",
+      "opponent": "Tennessee Titans",
+      "winPct": 81,
+      "time": null,
+      "gameAt": "2026-12-13T18:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 82,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 82,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 81.8,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-13T15:00:10.493000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "Carolina Hurricanes",
+      "opponent": "Boston Bruins",
+      "winPct": 79,
+      "time": null,
+      "gameAt": "2026-12-13T18:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 79,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 79,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 80,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-13T15:00:10.493000+00:00"
+    },
+    {
+      "league": "NBA",
+      "team": "Houston Rockets",
+      "opponent": "Chicago Bulls",
+      "winPct": 79,
+      "time": null,
+      "gameAt": "2026-12-13T23:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 78,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 79,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 79,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-13T15:00:10.493000+00:00"
+    },
+    {
+      "league": "SOC",
+      "team": "Ajax Amsterdam",
+      "opponent": "SC Cambuur",
+      "winPct": 75,
+      "time": null,
+      "gameAt": "2026-12-13T19:00:00.000Z",
+      "prices": [],
+      "postedAt": "2026-12-13T15:00:10.493000+00:00"
+    },
+    {
+      "league": "NBA",
+      "team": "Boston Celtics",
+      "opponent": "Brooklyn Nets",
+      "winPct": 74,
+      "time": null,
+      "gameAt": "2026-12-13T20:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 75,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 75,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 74,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-13T15:00:10.493000+00:00"
+    },
+    {
+      "league": "NFL",
+      "team": "Seattle Seahawks",
+      "opponent": "New York Giants",
+      "winPct": 79,
+      "time": null,
+      "gameAt": "2026-12-13T21:25:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 80,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 80,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 79.5,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-13T15:00:10.493000+00:00"
     }
   ],
   "props": [

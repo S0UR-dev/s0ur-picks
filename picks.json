@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T14:55:13.805Z",
+  "updatedAt": "2026-12-14T16:36:19.528Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 72,
-    "losses": 22,
+    "wins": 80,
+    "losses": 24,
     "pct": 77,
-    "units": "+6.8u"
+    "units": "+7.8u"
   },
   "moneyline": [
     {
@@ -312,6 +312,149 @@
         }
       ],
       "postedAt": "2026-12-13T21:00:09.663000+00:00"
+    },
+    {
+      "league": "NBA",
+      "team": "Boston Celtics",
+      "opponent": "Washington Wizards",
+      "winPct": 76,
+      "time": null,
+      "gameAt": "2026-12-15T00:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 78,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 78,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 78,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-14T15:00:08.324000+00:00"
+    },
+    {
+      "league": "NBA",
+      "team": "Detroit Pistons",
+      "opponent": "Brooklyn Nets",
+      "winPct": 75,
+      "time": null,
+      "gameAt": "2026-12-15T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 75,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 76,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 75,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-14T15:00:08.324000+00:00"
+    },
+    {
+      "league": "SOC",
+      "team": "Juventus",
+      "opponent": "Monza",
+      "winPct": 71,
+      "time": null,
+      "gameAt": "2026-12-14T19:45:00.000Z",
+      "prices": [],
+      "postedAt": "2026-12-14T15:00:08.324000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "San Jose Sharks",
+      "opponent": "Vancouver Canucks",
+      "winPct": 67,
+      "time": null,
+      "gameAt": "2026-12-15T03:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 67,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 68.1,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 68,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-14T15:00:08.324000+00:00"
+    },
+    {
+      "league": "NFL",
+      "team": "Jacksonville Jaguars",
+      "opponent": "Pittsburgh Steelers",
+      "winPct": 70,
+      "time": null,
+      "gameAt": "2026-12-15T01:15:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 71,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 71,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 70.8,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-14T15:00:08.324000+00:00"
+    },
+    {
+      "league": "SOC",
+      "team": "Benfica",
+      "opponent": "Braga",
+      "winPct": 70,
+      "time": null,
+      "gameAt": "2026-12-14T20:15:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 71,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-14T15:00:08.324000+00:00"
     }
   ],
   "props": [

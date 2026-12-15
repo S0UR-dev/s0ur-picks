@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:35:37.658Z",
+  "updatedAt": "2026-12-15T19:17:52.304Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 86,
@@ -777,6 +777,145 @@
         "Underdog 0.5"
       ],
       "postedAt": "2026-12-15T14:00:09.311000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Stephon Castle",
+      "side": "OVER",
+      "line": 3,
+      "stat": "FT made",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 64,
+      "needsPct": 54.2,
+      "opponent": "CLE",
+      "otherLines": [
+        "Dabble 3.5",
+        "PrizePicks 3"
+      ],
+      "postedAt": "2026-12-15T19:00:14.827000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Rasmus Dahlin",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "CGY",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-15T19:00:14.827000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Declan Chisholm",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "NYR",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-15T19:00:14.827000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Kyle Connor",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "STL",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-15T19:00:14.827000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Joel Hofer",
+      "side": "OVER",
+      "line": 2.5,
+      "stat": "Goals against",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "WPG",
+      "otherLines": [
+        "Dabble 2.5",
+        "PrizePicks 2.5",
+        "Underdog 2.5"
+      ],
+      "postedAt": "2026-12-15T19:00:14.827000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Nicolas Deslauriers",
+      "side": "OVER",
+      "line": 3,
+      "stat": "Hits",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "CBJ",
+      "otherLines": [
+        "Dabble 3.5",
+        "PrizePicks 3",
+        "Sleeper 3.5"
+      ],
+      "postedAt": "2026-12-15T19:00:14.827000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Garnet Hathaway",
+      "side": "UNDER",
+      "line": 4.5,
+      "stat": "Hits",
+      "book": "Sleeper",
+      "confidence": "MEDIUM",
+      "winPct": 64,
+      "needsPct": 57.1,
+      "opponent": "BOS",
+      "otherLines": [
+        "Dabble 3.5",
+        "PrizePicks 4.5",
+        "Sleeper 4.5"
+      ],
+      "postedAt": "2026-12-15T19:00:14.827000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Jared Spurgeon",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "TOR",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-15T19:00:14.827000+00:00"
     }
   ]
 }

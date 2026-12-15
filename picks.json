@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:59:50.117Z",
+  "updatedAt": "2026-12-15T14:51:07.066Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 80,
@@ -8,311 +8,6 @@
     "units": "+7.8u"
   },
   "moneyline": [
-    {
-      "league": "NFL",
-      "team": "Detroit Lions",
-      "opponent": "Tennessee Titans",
-      "winPct": 81,
-      "time": null,
-      "gameAt": "2026-12-13T18:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 82,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 82,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 81.8,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-13T15:00:10.493000+00:00"
-    },
-    {
-      "league": "NHL",
-      "team": "Carolina Hurricanes",
-      "opponent": "Boston Bruins",
-      "winPct": 79,
-      "time": null,
-      "gameAt": "2026-12-13T18:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 79,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 79,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 80,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-13T15:00:10.493000+00:00"
-    },
-    {
-      "league": "NBA",
-      "team": "Houston Rockets",
-      "opponent": "Chicago Bulls",
-      "winPct": 79,
-      "time": null,
-      "gameAt": "2026-12-13T23:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 78,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 79,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 79,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-13T15:00:10.493000+00:00"
-    },
-    {
-      "league": "SOC",
-      "team": "Ajax Amsterdam",
-      "opponent": "SC Cambuur",
-      "winPct": 75,
-      "time": null,
-      "gameAt": "2026-12-13T19:00:00.000Z",
-      "prices": [],
-      "postedAt": "2026-12-13T15:00:10.493000+00:00"
-    },
-    {
-      "league": "NBA",
-      "team": "Boston Celtics",
-      "opponent": "Brooklyn Nets",
-      "winPct": 74,
-      "time": null,
-      "gameAt": "2026-12-13T20:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 75,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 75,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 74,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-13T15:00:10.493000+00:00"
-    },
-    {
-      "league": "NFL",
-      "team": "Seattle Seahawks",
-      "opponent": "New York Giants",
-      "winPct": 79,
-      "time": null,
-      "gameAt": "2026-12-13T21:25:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 80,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 80,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 79.5,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-13T15:00:10.493000+00:00"
-    },
-    {
-      "league": "CBB",
-      "team": "Ucla Bruins",
-      "opponent": "Washington Huskies",
-      "winPct": 82,
-      "time": null,
-      "gameAt": "2026-12-14T01:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket US",
-          "cents": 81,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-13T21:00:09.663000+00:00"
-    },
-    {
-      "league": "NBA",
-      "team": "San Antonio Spurs",
-      "opponent": "LA Clippers",
-      "winPct": 71,
-      "time": null,
-      "gameAt": "2026-12-14T00:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 72,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 72,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 72,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-13T21:00:09.663000+00:00"
-    },
-    {
-      "league": "CBB",
-      "team": "Fairfield Stags",
-      "opponent": "Le Moyne Dolphins",
-      "winPct": 72,
-      "time": null,
-      "gameAt": "2026-12-13T22:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket US",
-          "cents": 72,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-13T21:00:09.663000+00:00"
-    },
-    {
-      "league": "NFL",
-      "team": "San Francisco 49ers",
-      "opponent": "Los Angeles Rams",
-      "winPct": 69,
-      "time": null,
-      "gameAt": "2026-12-13T21:25:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 69,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 70,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 69.5,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-13T21:00:09.663000+00:00"
-    },
-    {
-      "league": "NFL",
-      "team": "Las Vegas Raiders",
-      "opponent": "Los Angeles Chargers",
-      "winPct": 60,
-      "time": null,
-      "gameAt": "2026-12-13T21:05:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 60.9,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 60.9,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 60.3,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-13T21:00:09.663000+00:00"
-    },
-    {
-      "league": "NHL",
-      "team": "Tampa Bay Lightning",
-      "opponent": "St. Louis Blues",
-      "winPct": 54,
-      "time": null,
-      "gameAt": "2026-12-14T01:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 53.9,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 53.9,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 54,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-13T21:00:09.663000+00:00"
-    },
     {
       "league": "NBA",
       "team": "Boston Celtics",
@@ -609,228 +304,6 @@
   ],
   "props": [
     {
-      "league": "NBA",
-      "player": "Amen Thompson",
-      "side": "UNDER",
-      "line": 3,
-      "stat": "FT made",
-      "book": "PrizePicks",
-      "confidence": "HIGH",
-      "winPct": 63,
-      "needsPct": 54.2,
-      "opponent": "CHI",
-      "otherLines": [
-        "Dabble 2.5",
-        "PrizePicks 3"
-      ],
-      "postedAt": "2026-12-13T14:01:19.304000+00:00"
-    },
-    {
-      "league": "NFL",
-      "player": "Austin Ekeler",
-      "side": "OVER",
-      "line": 3.5,
-      "stat": "Rush attempts",
-      "book": "Underdog",
-      "confidence": "HIGH",
-      "winPct": 71,
-      "needsPct": 63.6,
-      "opponent": "HOU",
-      "otherLines": [
-        "Dabble 5.5",
-        "Underdog 3.5"
-      ],
-      "postedAt": "2026-12-13T14:01:19.304000+00:00"
-    },
-    {
-      "league": "SOC",
-      "player": "Nicolas Jackson",
-      "side": "OVER",
-      "line": 2.5,
-      "stat": "Shots",
-      "book": "Underdog",
-      "confidence": "HIGH",
-      "winPct": 72,
-      "needsPct": 64.4,
-      "opponent": "COVENTRY",
-      "otherLines": [
-        "Dabble 3.5"
-      ],
-      "postedAt": "2026-12-13T14:01:19.304000+00:00"
-    },
-    {
-      "league": "NFL",
-      "player": "Myles Garrett",
-      "side": "UNDER",
-      "line": 0.25,
-      "stat": "Sacks",
-      "book": "Underdog",
-      "confidence": "HIGH",
-      "winPct": 68,
-      "needsPct": 60.1,
-      "opponent": "SF",
-      "otherLines": [
-        "Dabble 0.5",
-        "Underdog 0.25"
-      ],
-      "postedAt": "2026-12-13T14:01:19.304000+00:00"
-    },
-    {
-      "league": "NHL",
-      "player": "Andrei Svechnikov",
-      "side": "UNDER",
-      "line": 0.5,
-      "stat": "Assists",
-      "book": "Underdog",
-      "confidence": "HIGH",
-      "winPct": 60,
-      "needsPct": 53.5,
-      "opponent": null,
-      "otherLines": [
-        "Dabble 0.5",
-        "Splash 0.5",
-        "Underdog 0.5"
-      ],
-      "postedAt": "2026-12-13T14:01:19.304000+00:00"
-    },
-    {
-      "league": "NFL",
-      "player": "Caleb Douglas",
-      "side": "UNDER",
-      "line": 7,
-      "stat": "Targets",
-      "book": "PrizePicks",
-      "confidence": "MEDIUM",
-      "winPct": 61,
-      "needsPct": 54.2,
-      "opponent": "CHI",
-      "otherLines": [
-        "PrizePicks 7",
-        "Underdog 6.5"
-      ],
-      "postedAt": "2026-12-13T14:01:19.304000+00:00"
-    },
-    {
-      "league": "NBA",
-      "player": "Obi Toppin",
-      "side": "UNDER",
-      "line": 1.5,
-      "stat": "3-Pointers",
-      "book": "PrizePicks",
-      "confidence": "MEDIUM",
-      "winPct": 60,
-      "needsPct": 54.2,
-      "opponent": "DET",
-      "otherLines": [
-        "Dabble 1.5",
-        "PrizePicks 1.5",
-        "Underdog 1.5"
-      ],
-      "postedAt": "2026-12-13T14:01:19.304000+00:00"
-    },
-    {
-      "league": "NFL",
-      "player": "Danielle Hunter",
-      "side": "UNDER",
-      "line": 0.5,
-      "stat": "Sacks",
-      "book": "Sleeper",
-      "confidence": "MEDIUM",
-      "winPct": 57,
-      "needsPct": 52.1,
-      "opponent": "WAS",
-      "otherLines": [
-        "Dabble 0.5",
-        "PrizePicks 0.75",
-        "Underdog 0.75"
-      ],
-      "postedAt": "2026-12-13T14:01:19.304000+00:00"
-    },
-    {
-      "league": "NHL",
-      "player": "Judd Caulfield",
-      "side": "UNDER",
-      "line": 3.5,
-      "stat": "Hits",
-      "book": "Sleeper",
-      "confidence": "HIGH",
-      "winPct": 68,
-      "needsPct": 58.8,
-      "opponent": "TOR",
-      "otherLines": [
-        "Dabble 2.5",
-        "Sleeper 3.5"
-      ],
-      "postedAt": "2026-12-13T19:00:39.216000+00:00"
-    },
-    {
-      "league": "SOC",
-      "player": "Thibaut Courtois",
-      "side": "OVER",
-      "line": 1.5,
-      "stat": "Saves",
-      "book": "Underdog",
-      "confidence": "HIGH",
-      "winPct": 63,
-      "needsPct": 53.5,
-      "opponent": "OSA",
-      "otherLines": [
-        "Dabble 2"
-      ],
-      "postedAt": "2026-12-13T19:00:39.216000+00:00"
-    },
-    {
-      "league": "NBA",
-      "player": "Jayson Tatum",
-      "side": "UNDER",
-      "line": 22.5,
-      "stat": "FG attempts",
-      "book": "PrizePicks",
-      "confidence": "MEDIUM",
-      "winPct": 61,
-      "needsPct": 54.2,
-      "opponent": "BKN",
-      "otherLines": [
-        "Dabble 20.5",
-        "PrizePicks 22.5"
-      ],
-      "postedAt": "2026-12-13T19:00:39.216000+00:00"
-    },
-    {
-      "league": "NBA",
-      "player": "Buddy Hield",
-      "side": "UNDER",
-      "line": 6.5,
-      "stat": "3-Pt attempts",
-      "book": "PrizePicks",
-      "confidence": "MEDIUM",
-      "winPct": 61,
-      "needsPct": 54.2,
-      "opponent": "HOU",
-      "otherLines": [
-        "Dabble 6",
-        "PrizePicks 6.5"
-      ],
-      "postedAt": "2026-12-13T19:00:39.216000+00:00"
-    },
-    {
-      "league": "NBA",
-      "player": "Daniss Jenkins",
-      "side": "OVER",
-      "line": 5,
-      "stat": "FG made",
-      "book": "PrizePicks",
-      "confidence": "MEDIUM",
-      "winPct": 60,
-      "needsPct": 54.2,
-      "opponent": "IND",
-      "otherLines": [
-        "Dabble 5.5",
-        "PrizePicks 5"
-      ],
-      "postedAt": "2026-12-13T19:00:39.216000+00:00"
-    },
-    {
       "league": "SOC",
       "player": "Gustavo Varela",
       "side": "OVER",
@@ -1065,6 +538,107 @@
         "Underdog 5.5"
       ],
       "postedAt": "2026-12-14T19:00:36.233000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Zemgus Girgensons",
+      "side": "UNDER",
+      "line": 3,
+      "stat": "Hits",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 63,
+      "needsPct": 54.2,
+      "opponent": "PIT",
+      "otherLines": [
+        "PrizePicks 3",
+        "Sleeper 2.5"
+      ],
+      "postedAt": "2026-12-15T14:00:09.311000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Beck Malenstyn",
+      "side": "UNDER",
+      "line": 4,
+      "stat": "Hits",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 63,
+      "needsPct": 54.2,
+      "opponent": "CGY",
+      "otherLines": [
+        "PrizePicks 4",
+        "Sleeper 3.5"
+      ],
+      "postedAt": "2026-12-15T14:00:09.311000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Jordan Staal",
+      "side": "UNDER",
+      "line": 11,
+      "stat": "Faceoffs won",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 62,
+      "needsPct": 54.2,
+      "opponent": "CBJ",
+      "otherLines": [
+        "PrizePicks 11"
+      ],
+      "postedAt": "2026-12-15T14:00:09.311000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Brady Skjei",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "SEA",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-15T14:00:09.311000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Nick Perbix",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "SEA",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-15T14:00:09.311000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Brayden Point",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "PIT",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-15T14:00:09.311000+00:00"
     }
   ]
 }

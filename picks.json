@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:45:53.625Z",
+  "updatedAt": "2026-12-15T22:11:19.919Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 86,
@@ -438,6 +438,98 @@
         }
       ],
       "postedAt": "2026-12-15T15:00:09.226000+00:00"
+    },
+    {
+      "league": "CBB",
+      "team": "East Tennessee State Buccaneers",
+      "opponent": "Northern Kentucky Norse",
+      "winPct": 77,
+      "time": null,
+      "gameAt": "2026-12-16T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket US",
+          "cents": 79,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-15T21:00:10.682000+00:00"
+    },
+    {
+      "league": "CBB",
+      "team": "Sam Houston Bearkats",
+      "opponent": "Omaha Mavericks",
+      "winPct": 71,
+      "time": null,
+      "gameAt": "2026-12-16T01:45:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket US",
+          "cents": 71,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-15T21:00:10.682000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "Nashville Predators",
+      "opponent": "Seattle Kraken",
+      "winPct": 66,
+      "time": null,
+      "gameAt": "2026-12-16T01:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 67,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 67,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 67,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-15T21:00:10.682000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "Minnesota Wild",
+      "opponent": "Toronto Maple Leafs",
+      "winPct": 61,
+      "time": null,
+      "gameAt": "2026-12-16T01:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 62,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 62,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 62,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-15T21:00:10.682000+00:00"
     }
   ],
   "props": [

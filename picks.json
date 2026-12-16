@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:40:15.380Z",
+  "updatedAt": "2026-12-16T19:36:15.208Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 93,
@@ -667,6 +667,57 @@
         "Underdog 6.5"
       ],
       "postedAt": "2026-12-16T14:00:14.088000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Zion Williamson",
+      "side": "OVER",
+      "line": 4,
+      "stat": "FT made",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "NYK",
+      "otherLines": [
+        "Dabble 4.5",
+        "PrizePicks 4"
+      ],
+      "postedAt": "2026-12-16T19:01:16.639000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Terrence Shannon Jr.",
+      "side": "UNDER",
+      "line": 4,
+      "stat": "FG made",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "LAL",
+      "otherLines": [
+        "Dabble 3.5",
+        "PrizePicks 4"
+      ],
+      "postedAt": "2026-12-16T19:01:16.639000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Jamison Battle",
+      "side": "OVER",
+      "line": 5,
+      "stat": "FG attempts",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "SAS",
+      "otherLines": [
+        "Dabble 5.5",
+        "PrizePicks 5"
+      ],
+      "postedAt": "2026-12-16T19:01:16.639000+00:00"
     }
   ]
 }

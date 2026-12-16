@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:53:32.690Z",
+  "updatedAt": "2026-12-16T14:48:44.878Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 86,
@@ -479,6 +479,38 @@
         "Underdog 0.5"
       ],
       "postedAt": "2026-12-15T19:00:14.827000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Jordan Love",
+      "side": "OVER",
+      "line": 0.5,
+      "stat": "Rush yards",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 49.8,
+      "opponent": null,
+      "otherLines": [
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-16T14:00:14.088000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Jayden Daniels",
+      "side": "UNDER",
+      "line": 6.5,
+      "stat": "Rush attempts",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 69,
+      "needsPct": 61.4,
+      "opponent": null,
+      "otherLines": [
+        "Underdog 6.5"
+      ],
+      "postedAt": "2026-12-16T14:00:14.088000+00:00"
     }
   ]
 }

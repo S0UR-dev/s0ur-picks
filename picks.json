@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:54:02.643Z",
+  "updatedAt": "2026-12-17T14:45:34.649Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 94,
@@ -398,6 +398,23 @@
         "PrizePicks 5"
       ],
       "postedAt": "2026-12-16T19:01:16.639000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Tyrell Shavers",
+      "side": "UNDER",
+      "line": 5.5,
+      "stat": "Rec yards",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 71,
+      "needsPct": 56.9,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 5.5"
+      ],
+      "postedAt": "2026-12-17T14:00:57.264000+00:00"
     }
   ]
 }

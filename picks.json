@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:40:09.684Z",
+  "updatedAt": "2026-12-17T19:38:55.941Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 102,
@@ -577,6 +577,139 @@
         "Underdog 5.5"
       ],
       "postedAt": "2026-12-17T14:00:57.264000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Jameis Winston",
+      "side": "UNDER",
+      "line": 2.5,
+      "stat": "Rush attempts",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 68,
+      "needsPct": 49.5,
+      "opponent": null,
+      "otherLines": [
+        "Underdog 2.5"
+      ],
+      "postedAt": "2026-12-17T19:00:17.039000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Rhamondre Stevenson",
+      "side": "UNDER",
+      "line": 4.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 53.5,
+      "opponent": "KC",
+      "otherLines": [
+        "Underdog 4.5"
+      ],
+      "postedAt": "2026-12-17T19:00:17.039000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Michael Mayer",
+      "side": "UNDER",
+      "line": 4.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 53.5,
+      "opponent": "DEN",
+      "otherLines": [
+        "Underdog 4.5"
+      ],
+      "postedAt": "2026-12-17T19:00:17.039000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Nickeil Alexander-Walker",
+      "side": "OVER",
+      "line": 3,
+      "stat": "FT made",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "DEN",
+      "otherLines": [
+        "Dabble 3.5",
+        "PrizePicks 3"
+      ],
+      "postedAt": "2026-12-17T19:00:17.039000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Anfernee Simons",
+      "side": "UNDER",
+      "line": 7,
+      "stat": "FG attempts",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "DAL",
+      "otherLines": [
+        "Dabble 6.5",
+        "PrizePicks 7"
+      ],
+      "postedAt": "2026-12-17T19:00:17.039000+00:00"
+    },
+    {
+      "league": "NFL",
+      "player": "Tre Tucker",
+      "side": "OVER",
+      "line": 4.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 52,
+      "needsPct": 46.7,
+      "opponent": "DEN",
+      "otherLines": [
+        "Sleeper 4.5",
+        "Underdog 4.5"
+      ],
+      "postedAt": "2026-12-17T19:00:17.039000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Andrew Nembhard",
+      "side": "UNDER",
+      "line": 1.5,
+      "stat": "Blk+Stl",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "POR",
+      "otherLines": [
+        "Dabble 1.5",
+        "PrizePicks 1.5"
+      ],
+      "postedAt": "2026-12-17T19:00:17.039000+00:00"
+    },
+    {
+      "league": "NBA",
+      "player": "Ja Morant",
+      "side": "UNDER",
+      "line": 1.5,
+      "stat": "Blk+Stl",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "IND",
+      "otherLines": [
+        "Dabble 1.5",
+        "PrizePicks 1.5"
+      ],
+      "postedAt": "2026-12-17T19:00:17.039000+00:00"
     }
   ]
 }

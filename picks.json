@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T14:45:34.649Z",
+  "updatedAt": "2026-12-17T15:37:44.111Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 94,
-    "losses": 33,
+    "wins": 102,
+    "losses": 36,
     "pct": 74,
-    "units": "+4.1u"
+    "units": "+4.0u"
   },
   "moneyline": [
     {
@@ -313,6 +313,168 @@
         }
       ],
       "postedAt": "2026-12-16T21:00:11.936000+00:00"
+    },
+    {
+      "league": "NFL",
+      "team": "San Francisco 49ers",
+      "opponent": "Los Angeles Chargers",
+      "winPct": 84,
+      "time": null,
+      "gameAt": "2026-12-18T01:15:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 84,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 85,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 84.3,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-17T15:00:13.163000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "Tampa Bay Lightning",
+      "opponent": "Calgary Flames",
+      "winPct": 69,
+      "time": null,
+      "gameAt": "2026-12-18T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 70,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 70,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 70,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-17T15:00:13.163000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "New Jersey Devils",
+      "opponent": "Toronto Maple Leafs",
+      "winPct": 66,
+      "time": null,
+      "gameAt": "2026-12-18T00:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 67,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 67,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 67,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-17T15:00:13.163000+00:00"
+    },
+    {
+      "league": "NBA",
+      "team": "Philadelphia 76ers",
+      "opponent": "Dallas Mavericks",
+      "winPct": 72,
+      "time": null,
+      "gameAt": "2026-12-18T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 73,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 74,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 73,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-17T15:00:13.163000+00:00"
+    },
+    {
+      "league": "NBA",
+      "team": "Denver Nuggets",
+      "opponent": "Atlanta Hawks",
+      "winPct": 62,
+      "time": null,
+      "gameAt": "2026-12-18T02:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 62,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 63,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 62,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-17T15:00:13.163000+00:00"
+    },
+    {
+      "league": "TEN",
+      "team": "Alice Tubello",
+      "opponent": "Sara Sorribes Tormo",
+      "winPct": 52,
+      "time": null,
+      "gameAt": "2026-12-17T17:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 53.1,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-17T15:00:13.163000+00:00"
     }
   ],
   "props": [

@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T14:43:00.907Z",
+  "updatedAt": "2026-12-18T15:36:35.000Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 102,
-    "losses": 36,
+    "wins": 110,
+    "losses": 39,
     "pct": 74,
-    "units": "+4.0u"
+    "units": "+4.5u"
   },
   "moneyline": [
     {
@@ -290,6 +290,136 @@
         }
       ],
       "postedAt": "2026-12-17T21:00:09.594000+00:00"
+    },
+    {
+      "league": "CFB",
+      "team": "Alabama Crimson Tide",
+      "opponent": "Cincinnati Bearcats",
+      "winPct": 85,
+      "time": null,
+      "gameAt": "2026-12-18T19:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 86,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 85,
+          "best": true,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-18T15:00:09.744000+00:00"
+    },
+    {
+      "league": "NBA",
+      "team": "Boston Celtics",
+      "opponent": "Utah Jazz",
+      "winPct": 84,
+      "time": null,
+      "gameAt": "2026-12-19T00:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 84,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 85,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 85,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-18T15:00:09.744000+00:00"
+    },
+    {
+      "league": "NBA",
+      "team": "San Antonio Spurs",
+      "opponent": "Chicago Bulls",
+      "winPct": 83,
+      "time": null,
+      "gameAt": "2026-12-19T01:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 84,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 85,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 84,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-18T15:00:09.744000+00:00"
+    },
+    {
+      "league": "SOC",
+      "team": "Bayern Munich",
+      "opponent": "Werder Bremen",
+      "winPct": 74,
+      "time": null,
+      "gameAt": "2026-12-18T19:30:00.000Z",
+      "prices": [],
+      "postedAt": "2026-12-18T15:00:09.744000+00:00"
+    },
+    {
+      "league": "SOC",
+      "team": "Internazionale",
+      "opponent": "Lecce",
+      "winPct": 77,
+      "time": null,
+      "gameAt": "2026-12-18T19:45:00.000Z",
+      "prices": [],
+      "postedAt": "2026-12-18T15:00:09.744000+00:00"
+    },
+    {
+      "league": "NHL",
+      "team": "Ottawa Senators",
+      "opponent": "Chicago Blackhawks",
+      "winPct": 77,
+      "time": null,
+      "gameAt": "2026-12-18T18:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 77,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 77,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 77,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-18T15:00:09.744000+00:00"
     }
   ],
   "props": [

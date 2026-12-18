@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:42:22.893Z",
+  "updatedAt": "2026-12-18T19:41:27.836Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 110,
@@ -709,6 +709,22 @@
         "Sleeper 2.5"
       ],
       "postedAt": "2026-12-18T14:00:37.788000+00:00"
+    },
+    {
+      "league": "NHL",
+      "player": "Mika Zibanejad",
+      "side": "OVER",
+      "line": 8.5,
+      "stat": "Faceoffs won",
+      "book": "Sleeper",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 52.6,
+      "opponent": "NSH",
+      "otherLines": [
+        "Dabble 9.5"
+      ],
+      "postedAt": "2026-12-18T19:00:23.307000+00:00"
     }
   ]
 }

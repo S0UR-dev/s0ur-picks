@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:15:23.563Z",
+  "updatedAt": "2026-12-19T19:58:41.686Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 119,
@@ -660,17 +660,17 @@
       "form": {
         "team": [
           "W",
-          "L",
           "W",
+          "L",
           "W",
           "W"
         ],
         "opponent": [
           "L",
+          "L",
           "W",
           "L",
-          "L",
-          "W"
+          "L"
         ]
       }
     },
@@ -1574,6 +1574,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-19",
+            "vs": "vs DOR",
+            "value": 6,
+            "hit": true
+          },
+          {
             "date": "2026-12-12",
             "vs": "@ KOE",
             "value": 6,
@@ -1596,17 +1602,11 @@
             "vs": "@ FCU",
             "value": 3,
             "hit": true
-          },
-          {
-            "date": "2026-11-07",
-            "vs": "vs FCA",
-            "value": 1,
-            "hit": false
           }
         ],
-        "hits": 3,
+        "hits": 4,
         "n": 5,
-        "avg": 2.6
+        "avg": 3.6
       }
     },
     {
@@ -1716,6 +1716,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-19",
+            "vs": "vs TOT",
+            "value": 1,
+            "hit": false
+          },
+          {
             "date": "2026-12-12",
             "vs": "vs LEE",
             "value": 1,
@@ -1738,17 +1744,11 @@
             "vs": "@ EVE",
             "value": 1,
             "hit": false
-          },
-          {
-            "date": "2026-11-22",
-            "vs": "vs MAN",
-            "value": 7,
-            "hit": true
           }
         ],
-        "hits": 3,
+        "hits": 2,
         "n": 5,
-        "avg": 3.8
+        "avg": 2.6
       }
     },
     {
@@ -1783,6 +1783,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-19",
+            "vs": "vs TOT",
+            "value": 4,
+            "hit": true
+          },
+          {
             "date": "2026-12-05",
             "vs": "@ CHE",
             "value": 0,
@@ -1805,17 +1811,11 @@
             "vs": "vs MAN",
             "value": 2,
             "hit": true
-          },
-          {
-            "date": "2026-11-08",
-            "vs": "@ CRY",
-            "value": 3,
-            "hit": true
           }
         ],
         "hits": 3,
         "n": 5,
-        "avg": 2
+        "avg": 2.2
       }
     },
     {

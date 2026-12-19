@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:37:36.480Z",
+  "updatedAt": "2026-12-19T14:29:09.996Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 110,
@@ -1015,6 +1015,557 @@
         }
       ],
       "form": null
+    },
+    {
+      "league": "SOC",
+      "player": "Diego Gómez",
+      "side": "OVER",
+      "line": 2.5,
+      "stat": "Shots",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 46.9,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 3"
+      ],
+      "postedAt": "2026-12-19T14:00:09.546000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 2.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "PrizePicks",
+          "line": 3,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-13",
+            "vs": "vs EVE",
+            "value": 2,
+            "hit": false
+          },
+          {
+            "date": "2026-12-05",
+            "vs": "@ NFO",
+            "value": 2,
+            "hit": false
+          },
+          {
+            "date": "2026-12-02",
+            "vs": "@ BOU",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "vs NEW",
+            "value": 5,
+            "hit": true
+          },
+          {
+            "date": "2026-11-22",
+            "vs": "@ HUL",
+            "value": 4,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 3.2
+      }
+    },
+    {
+      "league": "SOC",
+      "player": "Enzo Fernández",
+      "side": "OVER",
+      "line": 1.5,
+      "stat": "Shots",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 72,
+      "needsPct": 62.9,
+      "opponent": "Hull",
+      "otherLines": [
+        "Dabble 2.5"
+      ],
+      "postedAt": "2026-12-19T14:00:09.546000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 1.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "Dabble",
+          "line": 2.5,
+          "url": "https://dabble.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-12",
+            "vs": "vs CHE",
+            "value": 0,
+            "hit": false
+          },
+          {
+            "date": "2026-12-05",
+            "vs": "@ BRE",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-12-02",
+            "vs": "vs LEE",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "@ ARS",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-11-21",
+            "vs": "vs FUL",
+            "value": 0,
+            "hit": false
+          }
+        ],
+        "hits": 2,
+        "n": 5,
+        "avg": 1.4
+      }
+    },
+    {
+      "league": "SOC",
+      "player": "Mikel Oyarzabal",
+      "side": "OVER",
+      "line": 1.5,
+      "stat": "Shots",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 63,
+      "needsPct": 53.5,
+      "opponent": "BAR",
+      "otherLines": [
+        "Dabble 2"
+      ],
+      "postedAt": "2026-12-19T14:00:09.546000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 1.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "Dabble",
+          "line": 2,
+          "url": "https://dabble.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-13",
+            "vs": "vs GET",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-12-05",
+            "vs": "@ VIL",
+            "value": 4,
+            "hit": true
+          },
+          {
+            "date": "2026-12-02",
+            "vs": "vs RMA",
+            "value": 2,
+            "hit": true
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "vs SEV",
+            "value": 5,
+            "hit": true
+          },
+          {
+            "date": "2026-11-22",
+            "vs": "@ RAC",
+            "value": 7,
+            "hit": true
+          }
+        ],
+        "hits": 5,
+        "n": 5,
+        "avg": 4.2
+      }
+    },
+    {
+      "league": "SOC",
+      "player": "Christian Pulisic",
+      "side": "OVER",
+      "line": 1.5,
+      "stat": "Shots",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 63,
+      "needsPct": 53.5,
+      "opponent": "COM",
+      "otherLines": [
+        "Dabble 2"
+      ],
+      "postedAt": "2026-12-19T14:00:09.546000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 1.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "Dabble",
+          "line": 2,
+          "url": "https://dabble.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-13",
+            "vs": "@ NAP",
+            "value": 4,
+            "hit": true
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "vs PAR",
+            "value": 4,
+            "hit": true
+          },
+          {
+            "date": "2026-11-30",
+            "vs": "@ CAG",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-11-22",
+            "vs": "vs FRO",
+            "value": 2,
+            "hit": true
+          },
+          {
+            "date": "2026-11-08",
+            "vs": "@ GEN",
+            "value": 1,
+            "hit": false
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 2.4
+      }
+    },
+    {
+      "league": "SOC",
+      "player": "Christoph Baumgartner",
+      "side": "OVER",
+      "line": 1.5,
+      "stat": "Shots",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 73,
+      "needsPct": 64.4,
+      "opponent": "Dortmund",
+      "otherLines": [
+        "Dabble 2.5",
+        "PrizePicks 2.5"
+      ],
+      "postedAt": "2026-12-19T14:00:09.546000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 1.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "Dabble",
+          "line": 2.5,
+          "url": "https://dabble.com/",
+          "picked": false
+        },
+        {
+          "name": "PrizePicks",
+          "line": 2.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-12",
+            "vs": "@ KOE",
+            "value": 6,
+            "hit": true
+          },
+          {
+            "date": "2026-12-05",
+            "vs": "vs M05",
+            "value": 0,
+            "hit": false
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "@ SCF",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-11-21",
+            "vs": "@ FCU",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-11-07",
+            "vs": "vs FCA",
+            "value": 1,
+            "hit": false
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 2.6
+      }
+    },
+    {
+      "league": "CBB",
+      "player": "Gavin Placide",
+      "side": "UNDER",
+      "line": 14.5,
+      "stat": "Points",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 62,
+      "needsPct": 53.5,
+      "opponent": "WVU",
+      "otherLines": [
+        "Dabble 12.5",
+        "Underdog 14.5"
+      ],
+      "postedAt": "2026-12-19T14:00:09.546000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 14.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "Dabble",
+          "line": 12.5,
+          "url": "https://dabble.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-16",
+            "vs": "vs GWEB",
+            "value": 17,
+            "hit": false
+          },
+          {
+            "date": "2026-12-09",
+            "vs": "vs HAMP",
+            "value": 16,
+            "hit": false
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "vs MASS",
+            "value": 10,
+            "hit": true
+          },
+          {
+            "date": "2026-12-02",
+            "vs": "@ LSU",
+            "value": 15,
+            "hit": false
+          },
+          {
+            "date": "2026-11-27",
+            "vs": "vs MEM",
+            "value": 11,
+            "hit": true
+          }
+        ],
+        "hits": 2,
+        "n": 5,
+        "avg": 13.8
+      }
+    },
+    {
+      "league": "SOC",
+      "player": "Dominik Szoboszlai",
+      "side": "OVER",
+      "line": 1.5,
+      "stat": "Shots",
+      "book": "Sleeper",
+      "confidence": "HIGH",
+      "winPct": 74,
+      "needsPct": 65.4,
+      "opponent": "Spurs",
+      "otherLines": [
+        "Dabble 2.5",
+        "PrizePicks 2"
+      ],
+      "postedAt": "2026-12-19T14:00:09.546000+00:00",
+      "sites": [
+        {
+          "name": "Sleeper",
+          "line": 1.5,
+          "url": "https://sleeper.com/",
+          "picked": true
+        },
+        {
+          "name": "Dabble",
+          "line": 2.5,
+          "url": "https://dabble.com/",
+          "picked": false
+        },
+        {
+          "name": "PrizePicks",
+          "line": 2,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-12",
+            "vs": "vs LEE",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-05",
+            "vs": "@ CHE",
+            "value": 4,
+            "hit": true
+          },
+          {
+            "date": "2026-12-02",
+            "vs": "vs SUN",
+            "value": 6,
+            "hit": true
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "@ EVE",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-11-22",
+            "vs": "vs MAN",
+            "value": 7,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 3.8
+      }
+    },
+    {
+      "league": "SOC",
+      "player": "Alexis Mac Allister",
+      "side": "OVER",
+      "line": 1.5,
+      "stat": "Shots",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 57,
+      "needsPct": 49,
+      "opponent": "Spurs",
+      "otherLines": [
+        "Dabble 1.5"
+      ],
+      "postedAt": "2026-12-19T14:00:09.546000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 1.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "Dabble",
+          "line": 1.5,
+          "url": "https://dabble.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-05",
+            "vs": "@ CHE",
+            "value": 0,
+            "hit": false
+          },
+          {
+            "date": "2026-12-02",
+            "vs": "vs SUN",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "@ EVE",
+            "value": 4,
+            "hit": true
+          },
+          {
+            "date": "2026-11-22",
+            "vs": "vs MAN",
+            "value": 2,
+            "hit": true
+          },
+          {
+            "date": "2026-11-08",
+            "vs": "@ CRY",
+            "value": 3,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 2
+      }
     }
   ]
 }

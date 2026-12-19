@@ -2,6 +2,8 @@
 // Env: DISCORD_BOT_TOKEN, MONEYLINE_CHANNEL_IDS, PROPS_CHANNEL_IDS (comma-separated).
 import { writeFileSync } from 'node:fs';
 import { parseMoneyline, parseProps, parseRecord } from './parse.mjs';
+import { addForm } from './form.mjs';
+import { sitesFor } from './sites.mjs';
 
 const token = process.env.DISCORD_BOT_TOKEN;
 if (!token) { console.error('DISCORD_BOT_TOKEN missing'); process.exit(1); }
@@ -36,5 +38,7 @@ for (const id of ids('PROPS_CHANNEL_IDS')) {
 const key = (p) => JSON.stringify([p.league, p.team || p.player, p.opponent, p.stat, p.side, p.line]);
 const dedupe = (arr) => [...new Map(arr.sort((a, b) => a.postedAt.localeCompare(b.postedAt)).map((p) => [key(p), p])).values()];
 const out = { updatedAt: new Date().toISOString(), source: 'Krypt Scout picks bot', record, moneyline: dedupe(moneyline), props: dedupe(props) };
+for (const p of out.props) p.sites = sitesFor(p);
+try { await addForm(out); } catch (e) { console.warn(`form skipped: ${e.message}`); }
 writeFileSync('picks.json', JSON.stringify(out, null, 2) + '\n');
 console.log(`moneyline ${out.moneyline.length}, props ${out.props.length}`);

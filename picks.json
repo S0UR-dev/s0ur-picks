@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T14:59:21.566Z",
+  "updatedAt": "2026-12-19T15:29:34.702Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 110,
-    "losses": 39,
+    "wins": 119,
+    "losses": 42,
     "pct": 74,
-    "units": "+4.5u"
+    "units": "+4.2u"
   },
   "moneyline": [
     {
@@ -462,6 +462,257 @@
         "opponent": [
           "L",
           "W",
+          "W",
+          "W",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Seattle Seahawks",
+      "opponent": "Philadelphia Eagles",
+      "winPct": 85,
+      "time": null,
+      "gameAt": "2026-12-19T22:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 85,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 85,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 84.8,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-19T15:00:10.046000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "CFB",
+      "team": "Miami Hurricanes",
+      "opponent": "Texas Tech Red Raiders",
+      "winPct": 74,
+      "time": null,
+      "gameAt": "2026-12-20T00:30:00.000Z",
+      "prices": [],
+      "postedAt": "2026-12-19T15:00:10.046000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "L"
+        ],
+        "opponent": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Florida Panthers",
+      "opponent": "Calgary Flames",
+      "winPct": 69,
+      "time": null,
+      "gameAt": "2026-12-19T18:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 70,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 70,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 70,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-19T15:00:10.046000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Dallas Mavericks",
+      "opponent": "Chicago Bulls",
+      "winPct": 67,
+      "time": null,
+      "gameAt": "2026-12-20T01:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 67,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 68.1,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 67,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-19T15:00:10.046000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "L"
+        ],
+        "opponent": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "New Jersey Devils",
+      "opponent": "Boston Bruins",
+      "winPct": 65,
+      "time": null,
+      "gameAt": "2026-12-19T17:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 66,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 66,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 66,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-19T15:00:10.046000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Atlanta Hawks",
+      "opponent": "Orlando Magic",
+      "winPct": 61,
+      "time": null,
+      "gameAt": "2026-12-20T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 62,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 63,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 62,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-19T15:00:10.046000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "L",
           "W",
           "W",
           "L"

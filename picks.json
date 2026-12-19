@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:34:01.500Z",
+  "updatedAt": "2026-12-19T19:15:23.563Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 119,
@@ -1500,6 +1500,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-19",
+            "vs": "vs COMO",
+            "value": 4,
+            "hit": true
+          },
+          {
             "date": "2026-12-13",
             "vs": "@ NAP",
             "value": 4,
@@ -1522,17 +1528,11 @@
             "vs": "vs FRO",
             "value": 2,
             "hit": true
-          },
-          {
-            "date": "2026-11-08",
-            "vs": "@ GEN",
-            "value": 1,
-            "hit": false
           }
         ],
-        "hits": 3,
+        "hits": 4,
         "n": 5,
-        "avg": 2.4
+        "avg": 3
       }
     },
     {
@@ -1816,6 +1816,469 @@
         "hits": 3,
         "n": 5,
         "avg": 2
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "J.J. Moser",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "TOR",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-19T19:00:24.486000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 0.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-18",
+            "vs": "vs CGY",
+            "value": 2,
+            "hit": false
+          },
+          {
+            "date": "2026-12-16",
+            "vs": "@ PIT",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-14",
+            "vs": "@ STL",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-12",
+            "vs": "vs PIT",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-11",
+            "vs": "vs BOS",
+            "value": 1,
+            "hit": false
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 0.6
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "Alex Tuch",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "STL",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-19T19:00:24.486000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 0.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-18",
+            "vs": "vs DET",
+            "value": -2,
+            "hit": true
+          },
+          {
+            "date": "2026-12-16",
+            "vs": "@ DAL",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "@ COL",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-11",
+            "vs": "@ SEA",
+            "value": -1,
+            "hit": true
+          },
+          {
+            "date": "2026-12-08",
+            "vs": "@ VAN",
+            "value": 0,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": -0.2
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Chase Brown",
+      "side": "UNDER",
+      "line": 6.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 73,
+      "needsPct": 65.2,
+      "opponent": "CAR",
+      "otherLines": [
+        "Underdog 6.5"
+      ],
+      "postedAt": "2026-12-19T19:00:24.486000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 6.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-13",
+            "vs": "vs KC",
+            "value": 5,
+            "hit": true
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "@ CLE",
+            "value": 5,
+            "hit": true
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "vs NO",
+            "value": 2,
+            "hit": true
+          },
+          {
+            "date": "2026-11-24",
+            "vs": "@ WSH",
+            "value": 8,
+            "hit": false
+          },
+          {
+            "date": "2026-11-16",
+            "vs": "vs PIT",
+            "value": 9,
+            "hit": false
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 5.8
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "Jacob Trouba",
+      "side": "UNDER",
+      "line": 2,
+      "stat": "Hits",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "VAN",
+      "otherLines": [
+        "PrizePicks 2"
+      ],
+      "postedAt": "2026-12-19T19:00:24.486000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 2,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        }
+      ],
+      "form": null
+    },
+    {
+      "league": "SOC",
+      "player": "Oliver Baumann",
+      "side": "OVER",
+      "line": 2.5,
+      "stat": "Saves",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 60,
+      "needsPct": 53.5,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 3"
+      ],
+      "postedAt": "2026-12-19T19:00:24.486000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 2.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "PrizePicks",
+          "line": 3,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-13",
+            "vs": "vs MUN",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-05",
+            "vs": "@ SCF",
+            "value": 5,
+            "hit": true
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "vs FCA",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-11-21",
+            "vs": "@ SGE",
+            "value": 5,
+            "hit": true
+          },
+          {
+            "date": "2026-11-08",
+            "vs": "vs S04",
+            "value": 4,
+            "hit": true
+          }
+        ],
+        "hits": 4,
+        "n": 5,
+        "avg": 3.6
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Luther Burden",
+      "side": "UNDER",
+      "line": 7.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 63,
+      "needsPct": 56.3,
+      "opponent": "BUF",
+      "otherLines": [
+        "Sleeper 6.5",
+        "Underdog 7.5"
+      ],
+      "postedAt": "2026-12-19T19:00:24.486000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 7.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "Sleeper",
+          "line": 6.5,
+          "url": "https://sleeper.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-13",
+            "vs": "@ MIA",
+            "value": 5,
+            "hit": true
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "vs JAX",
+            "value": 6,
+            "hit": true
+          },
+          {
+            "date": "2026-11-26",
+            "vs": "@ DET",
+            "value": 7,
+            "hit": true
+          },
+          {
+            "date": "2026-11-22",
+            "vs": "vs NO",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-11-09",
+            "vs": "vs TB",
+            "value": 10,
+            "hit": false
+          }
+        ],
+        "hits": 4,
+        "n": 5,
+        "avg": 6.2
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "Vincent Trocheck",
+      "side": "UNDER",
+      "line": 9.5,
+      "stat": "Faceoffs won",
+      "book": "Sleeper",
+      "confidence": "MEDIUM",
+      "winPct": 59,
+      "needsPct": 52.9,
+      "opponent": "EDM",
+      "otherLines": [
+        "Dabble 8.5",
+        "PrizePicks 10"
+      ],
+      "postedAt": "2026-12-19T19:00:24.486000+00:00",
+      "sites": [
+        {
+          "name": "Sleeper",
+          "line": 9.5,
+          "url": "https://sleeper.com/",
+          "picked": true
+        },
+        {
+          "name": "Dabble",
+          "line": 8.5,
+          "url": "https://dabble.com/",
+          "picked": false
+        },
+        {
+          "name": "PrizePicks",
+          "line": 10,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": null
+    },
+    {
+      "league": "NFL",
+      "player": "Amon-Ra St. Brown",
+      "side": "UNDER",
+      "line": 10,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 60,
+      "needsPct": 53.5,
+      "opponent": "MIN",
+      "otherLines": [
+        "Sleeper 9.5",
+        "Underdog 10"
+      ],
+      "postedAt": "2026-12-19T19:00:24.486000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 10,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "Sleeper",
+          "line": 9.5,
+          "url": "https://sleeper.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-13",
+            "vs": "vs TEN",
+            "value": 13,
+            "hit": false
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "@ ATL",
+            "value": 9,
+            "hit": true
+          },
+          {
+            "date": "2026-11-26",
+            "vs": "vs CHI",
+            "value": 10,
+            "hit": false
+          },
+          {
+            "date": "2026-11-22",
+            "vs": "vs TB",
+            "value": 6,
+            "hit": true
+          },
+          {
+            "date": "2026-11-15",
+            "vs": "vs NE",
+            "value": 5,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 8.6
       }
     }
   ]

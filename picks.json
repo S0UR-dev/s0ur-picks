@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T14:45:55.337Z",
+  "updatedAt": "2026-12-20T15:34:33.213Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 121,
-    "losses": 42,
-    "pct": 74,
-    "units": "+5.1u"
+    "wins": 129,
+    "losses": 44,
+    "pct": 75,
+    "units": "+6.3u"
   },
   "moneyline": [
     {
@@ -502,6 +502,264 @@
           "W",
           "W",
           "W"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Miami Heat",
+      "opponent": "Sacramento Kings",
+      "winPct": 85,
+      "time": null,
+      "gameAt": "2026-12-20T23:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 85,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 86,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 85,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-20T15:00:08.730000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "L",
+          "L",
+          "W",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "San Antonio Spurs",
+      "opponent": "New Orleans Pelicans",
+      "winPct": 79,
+      "time": null,
+      "gameAt": "2026-12-21T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 80,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 80,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 80,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-20T15:00:08.730000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "L"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Colorado Avalanche",
+      "opponent": "Seattle Kraken",
+      "winPct": 75,
+      "time": null,
+      "gameAt": "2026-12-21T01:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 75,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 75,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 75,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-20T15:00:08.730000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "L"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Denver Broncos",
+      "opponent": "Las Vegas Raiders",
+      "winPct": 74,
+      "time": null,
+      "gameAt": "2026-12-20T21:25:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 74,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 74,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 73.5,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-20T15:00:08.730000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Tampa Bay Buccaneers",
+      "opponent": "New Orleans Saints",
+      "winPct": 72,
+      "time": null,
+      "gameAt": "2026-12-20T18:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 73,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 73,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 72.8,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-20T15:00:08.730000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "L"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "SOC",
+      "team": "Real Madrid",
+      "opponent": "Deportivo",
+      "winPct": 82,
+      "time": null,
+      "gameAt": "2026-12-20T20:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 83,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-20T15:00:08.730000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "D",
+          "W",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "D",
+          "W",
+          "L",
+          "L",
+          "D"
         ]
       }
     }

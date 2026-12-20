@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:34:33.213Z",
+  "updatedAt": "2026-12-20T16:23:35.173Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 129,
@@ -797,6 +797,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-20",
+            "vs": "vs IPS",
+            "value": 5,
+            "hit": true
+          },
+          {
             "date": "2026-12-13",
             "vs": "vs EVE",
             "value": 2,
@@ -819,17 +825,11 @@
             "vs": "vs NEW",
             "value": 5,
             "hit": true
-          },
-          {
-            "date": "2026-11-22",
-            "vs": "@ HUL",
-            "value": 4,
-            "hit": true
           }
         ],
         "hits": 3,
         "n": 5,
-        "avg": 3.2
+        "avg": 3.4
       }
     },
     {

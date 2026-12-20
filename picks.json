@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:44:08.944Z",
+  "updatedAt": "2026-12-20T19:37:33.441Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 129,
@@ -1570,6 +1570,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-20",
+            "vs": "@ FCU",
+            "value": 2,
+            "hit": false
+          },
+          {
             "date": "2026-12-13",
             "vs": "vs MUN",
             "value": 1,
@@ -1592,17 +1598,11 @@
             "vs": "@ SGE",
             "value": 5,
             "hit": true
-          },
-          {
-            "date": "2026-11-08",
-            "vs": "vs S04",
-            "value": 4,
-            "hit": true
           }
         ],
-        "hits": 4,
+        "hits": 3,
         "n": 5,
-        "avg": 3.6
+        "avg": 3.2
       }
     },
     {
@@ -2110,6 +2110,134 @@
         "hits": 3,
         "n": 5,
         "avg": 6.8
+      }
+    },
+    {
+      "league": "SOC",
+      "player": "Pierre-Emerick Aubameyang",
+      "side": "OVER",
+      "line": 1.5,
+      "stat": "Shots",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 63,
+      "needsPct": 56.9,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 2"
+      ],
+      "postedAt": "2026-12-20T19:00:09.637000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 1.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "PrizePicks",
+          "line": 2,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-13",
+            "vs": "vs ATH",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-05",
+            "vs": "@ RAC",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "vs BAR",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-11-21",
+            "vs": "@ ALA",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-11-07",
+            "vs": "@ ESP",
+            "value": 0,
+            "hit": false
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 2
+      }
+    },
+    {
+      "league": "NBA",
+      "player": "Allen Graves",
+      "side": "UNDER",
+      "line": 9.5,
+      "stat": "Points",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 56,
+      "needsPct": 51.5,
+      "opponent": null,
+      "otherLines": [
+        "Underdog 9.5"
+      ],
+      "postedAt": "2026-12-20T19:00:09.637000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 9.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-19",
+            "vs": "vs GS",
+            "value": 12,
+            "hit": false
+          },
+          {
+            "date": "2026-12-17",
+            "vs": "vs SA",
+            "value": 4,
+            "hit": true
+          },
+          {
+            "date": "2026-12-15",
+            "vs": "@ CHA",
+            "value": 7,
+            "hit": true
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "@ OKC",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-11",
+            "vs": "@ MIL",
+            "value": 2,
+            "hit": true
+          }
+        ],
+        "hits": 4,
+        "n": 5,
+        "avg": 5
       }
     }
   ]

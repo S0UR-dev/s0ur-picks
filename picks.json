@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:50:22.897Z",
+  "updatedAt": "2026-12-20T14:45:55.337Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 121,
@@ -1519,6 +1519,339 @@
         "hits": 3,
         "n": 5,
         "avg": 8.6
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Cody White",
+      "side": "UNDER",
+      "line": 3.5,
+      "stat": "Rec yards",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 73,
+      "needsPct": 56.9,
+      "opponent": null,
+      "otherLines": [
+        "Underdog 3.5"
+      ],
+      "postedAt": "2026-12-20T14:01:00.948000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 3.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-11",
+            "vs": "@ NE",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "vs CAR",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-11-22",
+            "vs": "@ DEN",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-11-15",
+            "vs": "vs SEA",
+            "value": 22,
+            "hit": false
+          },
+          {
+            "date": "2026-11-08",
+            "vs": "@ SF",
+            "value": 0,
+            "hit": true
+          }
+        ],
+        "hits": 4,
+        "n": 5,
+        "avg": 4.4
+      }
+    },
+    {
+      "league": "NBA",
+      "player": "Reed Sheppard",
+      "side": "UNDER",
+      "line": 1.5,
+      "stat": "Blk+Stl",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 62,
+      "needsPct": 54.2,
+      "opponent": "TOR",
+      "otherLines": [
+        "PrizePicks 1.5",
+        "Splash 1.5"
+      ],
+      "postedAt": "2026-12-20T14:01:00.948000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 1.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Splash",
+          "line": 1.5,
+          "url": "https://splashsports.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-19",
+            "vs": "@ MEM",
+            "value": 4,
+            "hit": false
+          },
+          {
+            "date": "2026-12-17",
+            "vs": "vs MIL",
+            "value": 3,
+            "hit": false
+          },
+          {
+            "date": "2026-12-15",
+            "vs": "vs NY",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "@ CHI",
+            "value": 1,
+            "hit": true
+          },
+          {
+            "date": "2026-12-11",
+            "vs": "@ LAC",
+            "value": 1,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 1.8
+      }
+    },
+    {
+      "league": "NBA",
+      "player": "Kevin Huerter",
+      "side": "OVER",
+      "line": 2.5,
+      "stat": "Rebounds",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "BOS",
+      "otherLines": [
+        "PrizePicks 2.5",
+        "Underdog 2.5"
+      ],
+      "postedAt": "2026-12-20T14:01:00.948000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 2.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 2.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-19",
+            "vs": "vs CLE",
+            "value": 2,
+            "hit": false
+          },
+          {
+            "date": "2026-12-17",
+            "vs": "vs PHX",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-12-15",
+            "vs": "vs BKN",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "@ IND",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-11",
+            "vs": "@ PHI",
+            "value": 7,
+            "hit": true
+          }
+        ],
+        "hits": 2,
+        "n": 5,
+        "avg": 2.8
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Malachi Fields",
+      "side": "OVER",
+      "line": 3.5,
+      "stat": "Targets",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "CLE",
+      "otherLines": [
+        "PrizePicks 3.5"
+      ],
+      "postedAt": "2026-12-20T14:01:00.948000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 3.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-13",
+            "vs": "@ SEA",
+            "value": 4,
+            "hit": true
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "vs SF",
+            "value": 7,
+            "hit": true
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "@ IND",
+            "value": 8,
+            "hit": true
+          },
+          {
+            "date": "2026-11-22",
+            "vs": "vs JAX",
+            "value": 6,
+            "hit": true
+          },
+          {
+            "date": "2026-11-13",
+            "vs": "vs WSH",
+            "value": 4,
+            "hit": true
+          }
+        ],
+        "hits": 5,
+        "n": 5,
+        "avg": 5.8
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Harold Fannin Jr.",
+      "side": "UNDER",
+      "line": 7.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 60,
+      "needsPct": 53.5,
+      "opponent": "NYG",
+      "otherLines": [
+        "PrizePicks 6.5",
+        "Sleeper 6.5",
+        "Underdog 7.5"
+      ],
+      "postedAt": "2026-12-20T14:01:00.948000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 7.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "PrizePicks",
+          "line": 6.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        },
+        {
+          "name": "Sleeper",
+          "line": 6.5,
+          "url": "https://sleeper.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-13",
+            "vs": "vs ATL",
+            "value": 7,
+            "hit": true
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "vs CIN",
+            "value": 9,
+            "hit": false
+          },
+          {
+            "date": "2026-11-30",
+            "vs": "vs LV",
+            "value": 7,
+            "hit": true
+          },
+          {
+            "date": "2026-11-15",
+            "vs": "vs HOU",
+            "value": 9,
+            "hit": false
+          },
+          {
+            "date": "2026-11-08",
+            "vs": "@ NO",
+            "value": 2,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 6.8
       }
     }
   ]

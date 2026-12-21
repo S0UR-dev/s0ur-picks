@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:43:34.748Z",
+  "updatedAt": "2026-12-21T19:42:00.608Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 140,
@@ -1225,6 +1225,439 @@
         "hits": 4,
         "n": 5,
         "avg": 5.4
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "Shayne Gostisbehere",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "VGK",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-21T19:00:41.201000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 0.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-19",
+            "vs": "@ COL",
+            "value": 2,
+            "hit": false
+          },
+          {
+            "date": "2026-12-18",
+            "vs": "@ UTA",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-16",
+            "vs": "@ CBJ",
+            "value": 2,
+            "hit": false
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "vs BOS",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-12",
+            "vs": "vs NYI",
+            "value": 0,
+            "hit": true
+          }
+        ],
+        "hits": 2,
+        "n": 5,
+        "avg": 1
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "Logan Stankoven",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "VGK",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-21T19:00:41.201000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 0.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-19",
+            "vs": "@ COL",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-18",
+            "vs": "@ UTA",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-16",
+            "vs": "@ CBJ",
+            "value": 5,
+            "hit": false
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "vs BOS",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-12",
+            "vs": "vs NYI",
+            "value": -1,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 1
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "Matthew Tkachuk",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "STL",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-21T19:00:41.201000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 0.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-19",
+            "vs": "vs CGY",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "@ DET",
+            "value": -1,
+            "hit": true
+          },
+          {
+            "date": "2026-12-11",
+            "vs": "vs PIT",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-09",
+            "vs": "vs BOS",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-05",
+            "vs": "@ MTL",
+            "value": -2,
+            "hit": true
+          }
+        ],
+        "hits": 4,
+        "n": 5,
+        "avg": -0.4
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "Jalen Chatfield",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "VGK",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-21T19:00:41.201000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 0.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-19",
+            "vs": "@ COL",
+            "value": -1,
+            "hit": true
+          },
+          {
+            "date": "2026-12-18",
+            "vs": "@ UTA",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-16",
+            "vs": "@ CBJ",
+            "value": 4,
+            "hit": false
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "vs BOS",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-12",
+            "vs": "vs NYI",
+            "value": -1,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 0.6
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "Vincent Trocheck",
+      "side": "UNDER",
+      "line": 3,
+      "stat": "Hits",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "VAN",
+      "otherLines": [
+        "PrizePicks 3",
+        "Sleeper 2.5"
+      ],
+      "postedAt": "2026-12-21T19:00:41.201000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 3,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Sleeper",
+          "line": 2.5,
+          "url": "https://sleeper.com/",
+          "picked": false
+        }
+      ],
+      "form": null
+    },
+    {
+      "league": "NBA",
+      "player": "Danny Wolf",
+      "side": "OVER",
+      "line": 7.5,
+      "stat": "Reb+Ast",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 57,
+      "needsPct": 51,
+      "opponent": null,
+      "otherLines": [
+        "Underdog 7.5"
+      ],
+      "postedAt": "2026-12-21T19:00:41.201000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 7.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-20",
+            "vs": "vs WSH",
+            "value": 4,
+            "hit": false
+          },
+          {
+            "date": "2026-12-19",
+            "vs": "vs ORL",
+            "value": 9,
+            "hit": true
+          },
+          {
+            "date": "2026-12-17",
+            "vs": "vs DAL",
+            "value": 6,
+            "hit": false
+          },
+          {
+            "date": "2026-12-15",
+            "vs": "@ DET",
+            "value": 3,
+            "hit": false
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "vs BOS",
+            "value": 10,
+            "hit": true
+          }
+        ],
+        "hits": 2,
+        "n": 5,
+        "avg": 6.4
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "Carter Verhaeghe",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "STL",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-21T19:00:41.201000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 0.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-19",
+            "vs": "vs CGY",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-16",
+            "vs": "@ BOS",
+            "value": -3,
+            "hit": true
+          },
+          {
+            "date": "2026-12-15",
+            "vs": "@ PHI",
+            "value": -1,
+            "hit": true
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "@ DET",
+            "value": -1,
+            "hit": true
+          },
+          {
+            "date": "2026-12-11",
+            "vs": "vs PIT",
+            "value": 2,
+            "hit": false
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": -0.4
       }
     }
   ]

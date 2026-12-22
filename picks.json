@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:44:48.433Z",
+  "updatedAt": "2026-12-22T19:46:44.574Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 148,
@@ -1408,6 +1408,292 @@
           "line": 4.5,
           "url": "https://underdogfantasy.com/pick-em/higher-lower",
           "picked": false
+        }
+      ],
+      "form": null
+    },
+    {
+      "league": "CFB",
+      "player": "Rece Verhoff",
+      "side": "UNDER",
+      "line": 3.5,
+      "stat": "Extra points",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 62,
+      "needsPct": 54.2,
+      "opponent": "ILL",
+      "otherLines": [
+        "PrizePicks 3.5"
+      ],
+      "postedAt": "2026-12-22T19:00:22.161000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 3.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        }
+      ],
+      "form": null
+    },
+    {
+      "league": "CFB",
+      "player": "Carson Smith",
+      "side": "OVER",
+      "line": 1.5,
+      "stat": "Extra points",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "WASH",
+      "otherLines": [
+        "PrizePicks 1.5",
+        "Underdog 1.5"
+      ],
+      "postedAt": "2026-12-22T19:00:22.161000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 1.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 1.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": null
+    },
+    {
+      "league": "NHL",
+      "player": "Anthony Stolarz",
+      "side": "UNDER",
+      "line": 3.5,
+      "stat": "Goals against",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "DET",
+      "otherLines": [
+        "PrizePicks 3.5",
+        "Underdog 3.5"
+      ],
+      "postedAt": "2026-12-22T19:00:22.161000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 3.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 3.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-20",
+            "vs": "vs TB",
+            "value": 4,
+            "hit": false
+          },
+          {
+            "date": "2026-12-18",
+            "vs": "@ NJ",
+            "value": 2,
+            "hit": true
+          },
+          {
+            "date": "2026-12-16",
+            "vs": "@ MIN",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "vs VGK",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "@ CAR",
+            "value": 4,
+            "hit": false
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 3.2
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "Connor Brown",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "NYR",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-22T19:00:22.161000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 0.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-21",
+            "vs": "vs NSH",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-19",
+            "vs": "vs BOS",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-18",
+            "vs": "vs TOR",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-16",
+            "vs": "vs NYR",
+            "value": -1,
+            "hit": true
+          },
+          {
+            "date": "2026-12-12",
+            "vs": "@ BOS",
+            "value": 0,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 0.2
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "Ryan O'Reilly",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "WPG",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-22T19:00:22.161000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 0.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-21",
+            "vs": "@ NJ",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-19",
+            "vs": "@ NYR",
+            "value": -1,
+            "hit": true
+          },
+          {
+            "date": "2026-12-16",
+            "vs": "vs SEA",
+            "value": -2,
+            "hit": true
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "@ SEA",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-11",
+            "vs": "@ VAN",
+            "value": 1,
+            "hit": false
+          }
+        ],
+        "hits": 2,
+        "n": 5,
+        "avg": 0
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "Adam Fantilli",
+      "side": "UNDER",
+      "line": 2,
+      "stat": "Hits",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 62,
+      "needsPct": 54.2,
+      "opponent": "MTL",
+      "otherLines": [
+        "PrizePicks 2"
+      ],
+      "postedAt": "2026-12-22T19:00:22.161000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 2,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
         }
       ],
       "form": null

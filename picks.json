@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:57:34.792Z",
+  "updatedAt": "2026-12-22T14:47:07.409Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 140,
@@ -934,6 +934,249 @@
         "n": 5,
         "avg": -0.6
       }
+    },
+    {
+      "league": "NBA",
+      "player": "Aday Mara",
+      "side": "UNDER",
+      "line": 2.5,
+      "stat": "Blk+Stl",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "DET",
+      "otherLines": [
+        "PrizePicks 2.5",
+        "Underdog 2.5"
+      ],
+      "postedAt": "2026-12-22T14:00:35.991000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 2.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 2.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-21",
+            "vs": "@ ATL",
+            "value": 4,
+            "hit": false
+          },
+          {
+            "date": "2026-12-19",
+            "vs": "@ CHA",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-17",
+            "vs": "vs SAC",
+            "value": 7,
+            "hit": false
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "vs TOR",
+            "value": 4,
+            "hit": false
+          },
+          {
+            "date": "2026-12-11",
+            "vs": "@ PHX",
+            "value": 0,
+            "hit": true
+          }
+        ],
+        "hits": 2,
+        "n": 5,
+        "avg": 3
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "Nick Suzuki",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "CBJ",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-22T14:00:35.991000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 0.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-20",
+            "vs": "@ MIN",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-19",
+            "vs": "@ BUF",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-15",
+            "vs": "vs EDM",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-12",
+            "vs": "@ CBJ",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-11",
+            "vs": "vs ANA",
+            "value": -3,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": -0.2
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "Justin Hryckowian",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "CGY",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-22T14:00:35.991000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 0.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-20",
+            "vs": "@ WPG",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-18",
+            "vs": "@ EDM",
+            "value": -2,
+            "hit": true
+          },
+          {
+            "date": "2026-12-16",
+            "vs": "vs WSH",
+            "value": -2,
+            "hit": true
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "vs STL",
+            "value": 4,
+            "hit": false
+          },
+          {
+            "date": "2026-12-10",
+            "vs": "vs TOR",
+            "value": 1,
+            "hit": false
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 0.2
+      }
+    },
+    {
+      "league": "CFB",
+      "player": "Reice Griffith",
+      "side": "OVER",
+      "line": 4.5,
+      "stat": "Kicking points",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 59,
+      "needsPct": 54.2,
+      "opponent": "GASO",
+      "otherLines": [
+        "PrizePicks 4.5",
+        "Splash 5.5",
+        "Underdog 4.5"
+      ],
+      "postedAt": "2026-12-22T14:00:35.991000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 4.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Splash",
+          "line": 5.5,
+          "url": "https://splashsports.com/",
+          "picked": false
+        },
+        {
+          "name": "Underdog",
+          "line": 4.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": null
     }
   ]
 }

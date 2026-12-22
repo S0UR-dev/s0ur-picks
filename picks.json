@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T14:47:07.409Z",
+  "updatedAt": "2026-12-22T15:44:38.674Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 140,
-    "losses": 45,
-    "pct": 76,
-    "units": "+8.8u"
+    "wins": 148,
+    "losses": 49,
+    "pct": 75,
+    "units": "+6.8u"
   },
   "moneyline": [
     {
@@ -497,6 +497,240 @@
           "W",
           "W",
           "L"
+        ]
+      }
+    },
+    {
+      "league": "SOC",
+      "team": "Sporting Cp",
+      "opponent": "Estoril",
+      "winPct": 82,
+      "time": null,
+      "gameAt": "2026-12-22T20:45:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 84,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-22T15:00:19.211000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "D",
+          "L",
+          "L",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "CFB",
+      "team": "Georgia Southern Eagles",
+      "opponent": "Toledo Rockets",
+      "winPct": 79,
+      "time": null,
+      "gameAt": "2026-12-22T22:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 79,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 79,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-22T15:00:19.211000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "CFB",
+      "team": "Washington Huskies",
+      "opponent": "Arizona State Sun Devils",
+      "winPct": 77,
+      "time": null,
+      "gameAt": "2026-12-23T01:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 78,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 77.5,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-22T15:00:19.211000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Dallas Stars",
+      "opponent": "Calgary Flames",
+      "winPct": 67,
+      "time": null,
+      "gameAt": "2026-12-23T01:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 68,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 68.1,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 68,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-22T15:00:19.211000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Tampa Bay Lightning",
+      "opponent": "St. Louis Blues",
+      "winPct": 67,
+      "time": null,
+      "gameAt": "2026-12-23T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 68,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 68.1,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 68,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-22T15:00:19.211000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "SOC",
+      "team": "Braga",
+      "opponent": "Académico de Viseu",
+      "winPct": 67,
+      "time": null,
+      "gameAt": "2026-12-22T18:45:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 68.1,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-22T15:00:19.211000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "W",
+          "D",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "D",
+          "L",
+          "L",
+          "L",
+          "W"
         ]
       }
     }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:56:28.923Z",
+  "updatedAt": "2026-12-23T14:49:10.521Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 149,
@@ -1011,6 +1011,400 @@
         }
       ],
       "form": null
+    },
+    {
+      "league": "NFL",
+      "player": "Jaxon Smith-Njigba",
+      "side": "OVER",
+      "line": 9,
+      "stat": "Targets",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 64,
+      "needsPct": 54.2,
+      "opponent": "LA",
+      "otherLines": [
+        "PrizePicks 9",
+        "Underdog 10.5"
+      ],
+      "postedAt": "2026-12-23T14:01:05.668000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 9,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 10.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-19",
+            "vs": "@ PHI",
+            "value": 8,
+            "hit": false
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "vs NYG",
+            "value": 9,
+            "hit": false
+          },
+          {
+            "date": "2026-12-08",
+            "vs": "vs DAL",
+            "value": 3,
+            "hit": false
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "@ SF",
+            "value": 8,
+            "hit": false
+          },
+          {
+            "date": "2026-11-15",
+            "vs": "@ LV",
+            "value": 10,
+            "hit": true
+          }
+        ],
+        "hits": 1,
+        "n": 5,
+        "avg": 7.6
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Jonnu Smith",
+      "side": "OVER",
+      "line": 2.5,
+      "stat": "Targets",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 62,
+      "needsPct": 54.2,
+      "opponent": "CHI",
+      "otherLines": [
+        "PrizePicks 2.5",
+        "Underdog 3.5"
+      ],
+      "postedAt": "2026-12-23T14:01:05.668000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 2.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 3.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-20",
+            "vs": "vs MIA",
+            "value": 2,
+            "hit": false
+          },
+          {
+            "date": "2026-12-14",
+            "vs": "vs BUF",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "@ NO",
+            "value": 0,
+            "hit": false
+          },
+          {
+            "date": "2026-11-26",
+            "vs": "@ LAR",
+            "value": 0,
+            "hit": false
+          },
+          {
+            "date": "2026-11-15",
+            "vs": "vs MIN",
+            "value": 0,
+            "hit": false
+          }
+        ],
+        "hits": 0,
+        "n": 5,
+        "avg": 0.6
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Ty Johnson",
+      "side": "OVER",
+      "line": 1.5,
+      "stat": "Rush yards",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 61,
+      "needsPct": 53.5,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 2.5",
+        "Underdog 1.5"
+      ],
+      "postedAt": "2026-12-23T14:01:05.668000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 1.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "PrizePicks",
+          "line": 2.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-20",
+            "vs": "vs CHI",
+            "value": 0,
+            "hit": false
+          },
+          {
+            "date": "2026-12-14",
+            "vs": "@ GB",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "@ NE",
+            "value": 6,
+            "hit": true
+          },
+          {
+            "date": "2026-11-27",
+            "vs": "vs KC",
+            "value": 0,
+            "hit": false
+          },
+          {
+            "date": "2026-11-22",
+            "vs": "vs MIA",
+            "value": 2,
+            "hit": true
+          }
+        ],
+        "hits": 2,
+        "n": 5,
+        "avg": 1.8
+      }
+    },
+    {
+      "league": "NBA",
+      "player": "Tyrese Maxey",
+      "side": "OVER",
+      "line": 4.5,
+      "stat": "Assists",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 68,
+      "needsPct": 61.4,
+      "opponent": "LAL",
+      "otherLines": [
+        "Underdog 4.5"
+      ],
+      "postedAt": "2026-12-23T14:01:05.668000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 4.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-22",
+            "vs": "@ CHA",
+            "value": 3,
+            "hit": false
+          },
+          {
+            "date": "2026-12-18",
+            "vs": "vs DAL",
+            "value": 4,
+            "hit": false
+          },
+          {
+            "date": "2026-12-15",
+            "vs": "@ ORL",
+            "value": 2,
+            "hit": false
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "vs ORL",
+            "value": 2,
+            "hit": false
+          },
+          {
+            "date": "2026-12-11",
+            "vs": "vs DET",
+            "value": 4,
+            "hit": false
+          }
+        ],
+        "hits": 0,
+        "n": 5,
+        "avg": 3
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Kyren Williams",
+      "side": "UNDER",
+      "line": 3.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 59,
+      "needsPct": 53.5,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 3",
+        "Underdog 3.5"
+      ],
+      "postedAt": "2026-12-23T14:01:05.668000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 3.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "PrizePicks",
+          "line": 3,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-20",
+            "vs": "vs DAL",
+            "value": 4,
+            "hit": false
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "@ SF",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-04",
+            "vs": "vs KC",
+            "value": 2,
+            "hit": true
+          },
+          {
+            "date": "2026-11-26",
+            "vs": "vs GB",
+            "value": 5,
+            "hit": false
+          },
+          {
+            "date": "2026-11-15",
+            "vs": "@ ARI",
+            "value": 5,
+            "hit": false
+          }
+        ],
+        "hits": 2,
+        "n": 5,
+        "avg": 3.2
+      }
+    },
+    {
+      "league": "NBA",
+      "player": "Craig Porter Jr.",
+      "side": "OVER",
+      "line": 0.5,
+      "stat": "3-Pointers",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 53,
+      "needsPct": 47.4,
+      "opponent": null,
+      "otherLines": [
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-23T14:01:05.668000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-22",
+            "vs": "vs NY",
+            "value": 0,
+            "hit": false
+          },
+          {
+            "date": "2026-12-20",
+            "vs": "vs UTAH",
+            "value": 1,
+            "hit": true
+          },
+          {
+            "date": "2026-12-19",
+            "vs": "@ DET",
+            "value": 0,
+            "hit": false
+          },
+          {
+            "date": "2026-12-17",
+            "vs": "@ ORL",
+            "value": 1,
+            "hit": true
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "vs ORL",
+            "value": 0,
+            "hit": false
+          }
+        ],
+        "hits": 2,
+        "n": 5,
+        "avg": 0.4
+      }
     }
   ]
 }

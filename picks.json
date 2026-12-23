@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T14:49:10.521Z",
+  "updatedAt": "2026-12-23T15:44:56.547Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 149,
-    "losses": 49,
+    "wins": 156,
+    "losses": 53,
     "pct": 75,
-    "units": "+7.2u"
+    "units": "+5.6u"
   },
   "moneyline": [
     {
@@ -477,6 +477,174 @@
           "L",
           "W",
           "L",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Minnesota Timberwolves",
+      "opponent": "Milwaukee Bucks",
+      "winPct": 79,
+      "time": null,
+      "gameAt": "2026-12-24T01:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 80,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 80,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 80,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-23T15:00:09.053000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "San Antonio Spurs",
+      "opponent": "Brooklyn Nets",
+      "winPct": 83,
+      "time": null,
+      "gameAt": "2026-12-24T00:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 83,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 83,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 83,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-23T15:00:09.053000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "CFB",
+      "team": "Oregon State Beavers",
+      "opponent": "Stanford Cardinal",
+      "winPct": 53,
+      "time": null,
+      "gameAt": "2026-12-24T00:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 53.1,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 53,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-23T15:00:09.053000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "L"
+        ],
+        "opponent": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "CFB",
+      "team": "Air Force Falcons",
+      "opponent": "UTSA Roadrunners",
+      "winPct": 75,
+      "time": null,
+      "gameAt": "2026-12-23T22:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 75,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 75,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-23T15:00:09.053000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "W",
+          "W",
+          "W",
           "L"
         ]
       }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:56:28.554Z",
+  "updatedAt": "2026-12-24T14:46:53.658Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 156,
@@ -1179,6 +1179,292 @@
         "hits": 0,
         "n": 5,
         "avg": 1.8
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Colby Parkinson",
+      "side": "UNDER",
+      "line": 6.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 70,
+      "needsPct": 58.7,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 5",
+        "Underdog 6.5"
+      ],
+      "postedAt": "2026-12-24T14:01:14.060000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 6.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "PrizePicks",
+          "line": 5,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-20",
+            "vs": "vs DAL",
+            "value": 10,
+            "hit": false
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "@ SF",
+            "value": 6,
+            "hit": true
+          },
+          {
+            "date": "2026-12-04",
+            "vs": "vs KC",
+            "value": 4,
+            "hit": true
+          },
+          {
+            "date": "2026-11-26",
+            "vs": "vs GB",
+            "value": 2,
+            "hit": true
+          },
+          {
+            "date": "2026-11-15",
+            "vs": "@ ARI",
+            "value": 2,
+            "hit": true
+          }
+        ],
+        "hits": 4,
+        "n": 5,
+        "avg": 4.8
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Chris Brooks",
+      "side": "UNDER",
+      "line": 3.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 78,
+      "needsPct": 66.8,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 2",
+        "Underdog 3.5"
+      ],
+      "postedAt": "2026-12-24T14:01:14.060000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 3.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "PrizePicks",
+          "line": 2,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-20",
+            "vs": "vs MIA",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-12-14",
+            "vs": "vs BUF",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "@ NO",
+            "value": 2,
+            "hit": true
+          },
+          {
+            "date": "2026-11-26",
+            "vs": "@ LAR",
+            "value": 5,
+            "hit": false
+          },
+          {
+            "date": "2026-11-15",
+            "vs": "vs MIN",
+            "value": 1,
+            "hit": true
+          }
+        ],
+        "hits": 4,
+        "n": 5,
+        "avg": 2.8
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Luther Burden III",
+      "side": "UNDER",
+      "line": 7.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 66,
+      "needsPct": 58.7,
+      "opponent": "GB",
+      "otherLines": [
+        "PrizePicks 6.5",
+        "Sleeper 6.5",
+        "Underdog 7.5"
+      ],
+      "postedAt": "2026-12-24T14:01:14.060000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 7.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "PrizePicks",
+          "line": 6.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        },
+        {
+          "name": "Sleeper",
+          "line": 6.5,
+          "url": "https://sleeper.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-20",
+            "vs": "@ BUF",
+            "value": 8,
+            "hit": false
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "@ MIA",
+            "value": 5,
+            "hit": true
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "vs JAX",
+            "value": 6,
+            "hit": true
+          },
+          {
+            "date": "2026-11-26",
+            "vs": "@ DET",
+            "value": 7,
+            "hit": true
+          },
+          {
+            "date": "2026-11-22",
+            "vs": "vs NO",
+            "value": 3,
+            "hit": true
+          }
+        ],
+        "hits": 4,
+        "n": 5,
+        "avg": 5.8
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Tank Dell",
+      "side": "UNDER",
+      "line": 3,
+      "stat": "Receptions",
+      "book": "PrizePicks",
+      "confidence": "MEDIUM",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 3",
+        "Sleeper 2.5",
+        "Underdog 2.5"
+      ],
+      "postedAt": "2026-12-24T14:01:14.060000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 3,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Sleeper",
+          "line": 2.5,
+          "url": "https://sleeper.com/",
+          "picked": false
+        },
+        {
+          "name": "Underdog",
+          "line": 2.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-20",
+            "vs": "vs JAX",
+            "value": 5,
+            "hit": false
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "@ WSH",
+            "value": 3,
+            "hit": false
+          },
+          {
+            "date": "2026-12-07",
+            "vs": "@ PIT",
+            "value": 4,
+            "hit": false
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "vs BAL",
+            "value": 4,
+            "hit": false
+          },
+          {
+            "date": "2026-11-20",
+            "vs": "vs IND",
+            "value": 3,
+            "hit": false
+          }
+        ],
+        "hits": 0,
+        "n": 5,
+        "avg": 3.8
       }
     }
   ]

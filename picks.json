@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T14:46:53.658Z",
+  "updatedAt": "2026-12-24T15:45:31.821Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 156,
-    "losses": 53,
+    "wins": 162,
+    "losses": 55,
     "pct": 75,
-    "units": "+5.6u"
+    "units": "+5.1u"
   },
   "moneyline": [
     {
@@ -326,6 +326,129 @@
         "opponent": [
           "L",
           "W",
+          "W",
+          "W",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Houston Texans",
+      "opponent": "Philadelphia Eagles",
+      "winPct": 75,
+      "time": null,
+      "gameAt": "2026-12-25T01:15:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 74,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 75,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 74,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-24T15:00:10.859000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "CFB",
+      "team": "Unlv Rebels",
+      "opponent": "San Diego State Aztecs",
+      "winPct": 61,
+      "time": null,
+      "gameAt": "2026-12-25T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 60.9,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 61,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-24T15:00:10.859000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "CFB",
+      "team": "Tulane Green Wave",
+      "opponent": "Wyoming Cowboys",
+      "winPct": 50,
+      "time": null,
+      "gameAt": "2026-12-24T19:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 51,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 50.5,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-24T15:00:10.859000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "L",
           "W",
           "W",
           "W"

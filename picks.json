@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T14:43:36.248Z",
+  "updatedAt": "2026-12-25T15:39:19.869Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 162,
-    "losses": 55,
+    "wins": 164,
+    "losses": 56,
     "pct": 75,
-    "units": "+5.1u"
+    "units": "+5.0u"
   },
   "moneyline": [
     {
@@ -128,6 +128,186 @@
           "L",
           "W",
           "W"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Boston Celtics",
+      "opponent": "Miami Heat",
+      "winPct": 67,
+      "time": null,
+      "gameAt": "2026-12-25T19:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 68,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 68.1,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 67.9,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-25T15:00:10.848000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "San Antonio Spurs",
+      "opponent": "New York Knicks",
+      "winPct": 65,
+      "time": null,
+      "gameAt": "2026-12-25T17:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 65,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 66,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 65.1,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-25T15:00:10.848000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Seattle Seahawks",
+      "opponent": "Los Angeles Rams",
+      "winPct": 64,
+      "time": null,
+      "gameAt": "2026-12-26T01:15:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 65,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 65,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 64.5,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-25T15:00:10.848000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "L",
+          "L",
+          "W",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Chicago Bears",
+      "opponent": "Green Bay Packers",
+      "winPct": 63,
+      "time": null,
+      "gameAt": "2026-12-25T18:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 63,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 64,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 63,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-25T15:00:10.848000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "L"
         ]
       }
     }

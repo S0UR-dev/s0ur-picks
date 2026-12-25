@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T20:35:30.218Z",
+  "updatedAt": "2026-12-25T21:34:10.565Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 164,
+    "wins": 165,
     "losses": 56,
     "pct": 75,
-    "units": "+5.0u"
+    "units": "+5.6u"
   },
   "moneyline": [
     {
@@ -296,6 +296,141 @@
       "postedAt": "2026-12-25T15:00:10.848000+00:00",
       "form": {
         "team": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Minnesota Timberwolves",
+      "opponent": "Oklahoma City Thunder",
+      "winPct": 61,
+      "time": null,
+      "gameAt": "2026-12-26T01:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 63,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 62,
+          "best": true,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 61.8,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-25T21:00:10.579000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Buffalo Bills",
+      "opponent": "Denver Broncos",
+      "winPct": 63,
+      "time": null,
+      "gameAt": "2026-12-25T21:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 62,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 62,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 61.1,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-25T21:00:10.579000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Los Angeles Lakers",
+      "opponent": "Philadelphia 76ers",
+      "winPct": 52,
+      "time": null,
+      "gameAt": "2026-12-25T22:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 53.9,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 53.9,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 53.2,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-25T21:00:10.579000+00:00",
+      "form": {
+        "team": [
           "L",
           "W",
           "W",
@@ -303,7 +438,7 @@
           "W"
         ],
         "opponent": [
-          "W",
+          "L",
           "L",
           "W",
           "L",
@@ -489,6 +624,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-25",
+            "vs": "vs GB",
+            "value": 4,
+            "hit": true
+          },
+          {
             "date": "2026-12-20",
             "vs": "@ BUF",
             "value": 8,
@@ -511,17 +652,11 @@
             "vs": "@ DET",
             "value": 7,
             "hit": true
-          },
-          {
-            "date": "2026-11-22",
-            "vs": "vs NO",
-            "value": 3,
-            "hit": true
           }
         ],
         "hits": 4,
         "n": 5,
-        "avg": 5.8
+        "avg": 6
       }
     },
     {

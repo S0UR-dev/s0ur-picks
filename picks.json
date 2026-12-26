@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:03:16.306Z",
+  "updatedAt": "2026-12-26T20:35:15.374Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 170,
@@ -529,16 +529,16 @@
         "team": [
           "L",
           "L",
+          "L",
           "W",
-          "W",
-          "L"
+          "W"
         ],
         "opponent": [
-          "L",
           "W",
           "L",
           "W",
-          "L"
+          "L",
+          "W"
         ]
       }
     },

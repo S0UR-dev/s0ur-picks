@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:37:51.692Z",
+  "updatedAt": "2026-12-27T19:34:57.413Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 178,
@@ -2189,6 +2189,67 @@
         "hits": 3,
         "n": 5,
         "avg": 5.8
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Jermaine Johnson II",
+      "side": "UNDER",
+      "line": 0.25,
+      "stat": "Sacks",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 71,
+      "needsPct": 61.4,
+      "opponent": "LV",
+      "otherLines": [
+        "Underdog 0.25"
+      ],
+      "postedAt": "2026-12-27T19:00:25.280000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 0.25,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-20",
+            "vs": "vs IND",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "@ DET",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "vs WSH",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "@ JAX",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-11-22",
+            "vs": "@ DAL",
+            "value": 0,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 0.4
       }
     }
   ]

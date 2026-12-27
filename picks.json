@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:38:09.437Z",
+  "updatedAt": "2026-12-27T21:30:04.858Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 178,
@@ -677,15 +677,15 @@
       "form": {
         "team": [
           "W",
-          "L",
+          "W",
           "L",
           "L",
           "L"
         ],
         "opponent": [
           "L",
-          "W",
           "L",
+          "W",
           "L",
           "L"
         ]
@@ -771,6 +771,264 @@
           "W",
           "W",
           "W",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "New York Knicks",
+      "opponent": "Brooklyn Nets",
+      "winPct": 79,
+      "time": null,
+      "gameAt": "2026-12-27T23:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 79,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 79,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 78.8,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-27T21:00:12.514000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Philadelphia 76ers",
+      "opponent": "LA Clippers",
+      "winPct": 79,
+      "time": null,
+      "gameAt": "2026-12-28T02:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 79,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 79,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 76.5,
+          "best": true,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-27T21:00:12.514000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "opponent": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Ottawa Senators",
+      "opponent": "New York Islanders",
+      "winPct": 64,
+      "time": null,
+      "gameAt": "2026-12-28T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Kalshi",
+          "cents": 64,
+          "best": true,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 64,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-27T21:00:12.514000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Colorado Avalanche",
+      "opponent": "Anaheim Ducks",
+      "winPct": 62,
+      "time": null,
+      "gameAt": "2026-12-28T01:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Kalshi",
+          "cents": 62,
+          "best": true,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 62,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-27T21:00:12.514000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "opponent": [
+          "W",
+          "L",
+          "L",
+          "W",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Las Vegas Raiders",
+      "opponent": "Tennessee Titans",
+      "winPct": 57,
+      "time": null,
+      "gameAt": "2026-12-27T21:05:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 57.1,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 58,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 57.3,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-27T21:00:12.514000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "opponent": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "San Francisco 49ers",
+      "opponent": "Kansas City Chiefs",
+      "winPct": 54,
+      "time": null,
+      "gameAt": "2026-12-27T21:25:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 53.9,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 53.9,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 53.2,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-27T21:00:12.514000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "W",
+          "L",
           "W"
         ]
       }
@@ -878,6 +1136,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-27",
+            "vs": "vs CAR",
+            "value": 1,
+            "hit": true
+          },
+          {
             "date": "2026-12-20",
             "vs": "vs BAL",
             "value": 2,
@@ -900,17 +1164,11 @@
             "vs": "vs DEN",
             "value": 2,
             "hit": true
-          },
-          {
-            "date": "2026-11-22",
-            "vs": "@ PHI",
-            "value": 3,
-            "hit": true
           }
         ],
         "hits": 4,
         "n": 5,
-        "avg": 3
+        "avg": 2.6
       }
     },
     {
@@ -1164,6 +1422,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-27",
+            "vs": "vs NE",
+            "value": 3,
+            "hit": false
+          },
+          {
             "date": "2026-12-20",
             "vs": "@ ARI",
             "value": 3,
@@ -1186,17 +1450,11 @@
             "vs": "@ LAC",
             "value": 2,
             "hit": false
-          },
-          {
-            "date": "2026-11-15",
-            "vs": "vs BUF",
-            "value": 4,
-            "hit": true
           }
         ],
-        "hits": 2,
+        "hits": 1,
         "n": 5,
-        "avg": 3.4
+        "avg": 3.2
       }
     },
     {
@@ -1232,6 +1490,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-27",
+            "vs": "vs NE",
+            "value": 4,
+            "hit": true
+          },
+          {
             "date": "2026-12-20",
             "vs": "@ ARI",
             "value": 1,
@@ -1254,17 +1518,11 @@
             "vs": "@ KC",
             "value": 11,
             "hit": true
-          },
-          {
-            "date": "2026-11-01",
-            "vs": "vs LV",
-            "value": 0,
-            "hit": false
           }
         ],
-        "hits": 2,
+        "hits": 3,
         "n": 5,
-        "avg": 3.4
+        "avg": 4.2
       }
     },
     {
@@ -1300,6 +1558,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-27",
+            "vs": "vs NE",
+            "value": 8,
+            "hit": false
+          },
+          {
             "date": "2026-12-20",
             "vs": "@ ARI",
             "value": 8,
@@ -1322,17 +1586,11 @@
             "vs": "@ LAC",
             "value": 5,
             "hit": true
-          },
-          {
-            "date": "2026-11-15",
-            "vs": "vs BUF",
-            "value": 14,
-            "hit": false
           }
         ],
         "hits": 2,
         "n": 5,
-        "avg": 8
+        "avg": 6.8
       }
     },
     {
@@ -1368,6 +1626,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-27",
+            "vs": "@ MIA",
+            "value": 5,
+            "hit": true
+          },
+          {
             "date": "2026-12-18",
             "vs": "vs SF",
             "value": 6,
@@ -1390,17 +1654,11 @@
             "vs": "vs NE",
             "value": 2,
             "hit": false
-          },
-          {
-            "date": "2026-11-22",
-            "vs": "vs NYJ",
-            "value": 4,
-            "hit": true
           }
         ],
         "hits": 3,
         "n": 5,
-        "avg": 4
+        "avg": 4.2
       }
     },
     {
@@ -1436,6 +1694,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-27",
+            "vs": "vs LAC",
+            "value": 4,
+            "hit": false
+          },
+          {
             "date": "2026-12-06",
             "vs": "@ DEN",
             "value": 2,
@@ -1458,17 +1722,11 @@
             "vs": "@ IND",
             "value": 5,
             "hit": false
-          },
-          {
-            "date": "2026-11-08",
-            "vs": "vs DET",
-            "value": 1,
-            "hit": true
           }
         ],
-        "hits": 3,
+        "hits": 2,
         "n": 5,
-        "avg": 3.6
+        "avg": 4.2
       }
     },
     {
@@ -1844,6 +2102,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-27",
+            "vs": "@ NO",
+            "value": 7,
+            "hit": true
+          },
+          {
             "date": "2026-12-20",
             "vs": "vs NYJ",
             "value": 10,
@@ -1866,17 +2130,11 @@
             "vs": "@ KC",
             "value": 7,
             "hit": true
-          },
-          {
-            "date": "2026-11-15",
-            "vs": "vs LAR",
-            "value": 1,
-            "hit": true
           }
         ],
         "hits": 3,
         "n": 5,
-        "avg": 6.6
+        "avg": 7.8
       }
     },
     {
@@ -1905,6 +2163,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-27",
+            "vs": "@ ATL",
+            "value": 8,
+            "hit": true
+          },
+          {
             "date": "2026-12-20",
             "vs": "vs NO",
             "value": 6,
@@ -1927,17 +2191,11 @@
             "vs": "vs CAR",
             "value": 6,
             "hit": true
-          },
-          {
-            "date": "2026-11-22",
-            "vs": "@ DET",
-            "value": 7,
-            "hit": true
           }
         ],
         "hits": 4,
         "n": 5,
-        "avg": 6.2
+        "avg": 6.4
       }
     },
     {
@@ -2095,6 +2353,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-27",
+            "vs": "@ NO",
+            "value": 7,
+            "hit": true
+          },
+          {
             "date": "2026-12-20",
             "vs": "vs NYJ",
             "value": 10,
@@ -2117,17 +2381,11 @@
             "vs": "@ KC",
             "value": 7,
             "hit": true
-          },
-          {
-            "date": "2026-11-15",
-            "vs": "vs LAR",
-            "value": 1,
-            "hit": true
           }
         ],
         "hits": 3,
         "n": 5,
-        "avg": 6.6
+        "avg": 7.8
       }
     },
     {

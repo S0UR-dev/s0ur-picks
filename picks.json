@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T14:51:12.155Z",
+  "updatedAt": "2026-12-28T15:46:59.288Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 178,
-    "losses": 62,
+    "wins": 186,
+    "losses": 66,
     "pct": 74,
-    "units": "+5.6u"
+    "units": "+4.8u"
   },
   "moneyline": [
     {
@@ -520,6 +520,264 @@
           "L",
           "L",
           "W",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Boston Celtics",
+      "opponent": "Cleveland Cavaliers",
+      "winPct": 77,
+      "time": null,
+      "gameAt": "2026-12-29T01:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 78,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 78,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 77.8,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-28T15:00:09.682000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Detroit Lions",
+      "opponent": "New York Giants",
+      "winPct": 73,
+      "time": null,
+      "gameAt": "2026-12-29T01:15:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 74,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 74,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 73.6,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-28T15:00:09.682000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "L",
+          "L",
+          "W",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Carolina Hurricanes",
+      "opponent": "Tampa Bay Lightning",
+      "winPct": 66,
+      "time": null,
+      "gameAt": "2026-12-29T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 67,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 67,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 67,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-28T15:00:09.682000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Phoenix Suns",
+      "opponent": "Golden State Warriors",
+      "winPct": 75,
+      "time": null,
+      "gameAt": "2026-12-29T02:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 76,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 76,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 75.6,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-28T15:00:09.682000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "L",
+          "L",
+          "L",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Los Angeles Kings",
+      "opponent": "Vancouver Canucks",
+      "winPct": 69,
+      "time": null,
+      "gameAt": "2026-12-29T02:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 69,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 69,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 69,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-28T15:00:09.682000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "SOC",
+      "team": "Braga",
+      "opponent": "Maritimo",
+      "winPct": 60,
+      "time": null,
+      "gameAt": "2026-12-28T18:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 60.9,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-28T15:00:09.682000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "L",
+          "W",
+          "D",
+          "W"
+        ],
+        "opponent": [
+          "D",
+          "L",
+          "L",
+          "L",
           "L"
         ]
       }

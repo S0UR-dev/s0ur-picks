@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:47:31.599Z",
+  "updatedAt": "2026-12-29T19:47:39.883Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 197,
@@ -1279,6 +1279,74 @@
         "hits": 5,
         "n": 5,
         "avg": -0.6
+      }
+    },
+    {
+      "league": "CFB",
+      "player": "Duke Clark",
+      "side": "UNDER",
+      "line": 2.5,
+      "stat": "Receptions",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 73,
+      "needsPct": 60.7,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 1.5",
+        "Underdog 2.5"
+      ],
+      "postedAt": "2026-12-29T19:00:17.864000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 2.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "PrizePicks",
+          "line": 1.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-11-27",
+            "vs": "@ FSU",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-11-21",
+            "vs": "vs VAN",
+            "value": 3,
+            "hit": false
+          },
+          {
+            "date": "2026-11-14",
+            "vs": "@ UK",
+            "value": 1,
+            "hit": true
+          },
+          {
+            "date": "2026-11-08",
+            "vs": "vs OU",
+            "value": 4,
+            "hit": false
+          },
+          {
+            "date": "2026-10-10",
+            "vs": "vs SC",
+            "value": 0,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 1.6
       }
     }
   ]

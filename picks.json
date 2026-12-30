@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:45:00.583Z",
+  "updatedAt": "2026-12-30T19:47:53.767Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 209,
@@ -1219,6 +1219,180 @@
         "n": 5,
         "avg": -0.2
       }
+    },
+    {
+      "league": "SOC",
+      "player": "Pedro Neto",
+      "side": "OVER",
+      "line": 1.5,
+      "stat": "Shots",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 63,
+      "needsPct": 53.5,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 2"
+      ],
+      "postedAt": "2026-12-30T19:00:19.828000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 1.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "PrizePicks",
+          "line": 2,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-27",
+            "vs": "@ COV",
+            "value": 4,
+            "hit": true
+          },
+          {
+            "date": "2026-12-21",
+            "vs": "vs AVL",
+            "value": 2,
+            "hit": true
+          },
+          {
+            "date": "2026-12-12",
+            "vs": "@ MNC",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-05",
+            "vs": "vs LIV",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-02",
+            "vs": "vs CRY",
+            "value": 2,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 2
+      }
+    },
+    {
+      "league": "CBB",
+      "player": "Devin Vanterpool",
+      "side": "OVER",
+      "line": 9.5,
+      "stat": "Points",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 62,
+      "needsPct": 54.2,
+      "opponent": "SJU",
+      "otherLines": [
+        "PrizePicks 9.5",
+        "Underdog 10.5"
+      ],
+      "postedAt": "2026-12-30T19:00:19.828000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 9.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 10.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-22",
+            "vs": "@ VILL",
+            "value": 6,
+            "hit": false
+          },
+          {
+            "date": "2026-12-19",
+            "vs": "vs SYR",
+            "value": 12,
+            "hit": true
+          },
+          {
+            "date": "2026-12-12",
+            "vs": "vs BTLR",
+            "value": 11,
+            "hit": true
+          },
+          {
+            "date": "2026-12-09",
+            "vs": "vs FAIR",
+            "value": 7,
+            "hit": false
+          },
+          {
+            "date": "2026-12-05",
+            "vs": "@ URI",
+            "value": 8,
+            "hit": false
+          }
+        ],
+        "hits": 2,
+        "n": 5,
+        "avg": 8.8
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Cairo Santos",
+      "side": "UNDER",
+      "line": 8.5,
+      "stat": "Kicking points",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 60,
+      "needsPct": 53.5,
+      "opponent": "DET",
+      "otherLines": [
+        "Sleeper 7.5",
+        "Splash 7.5",
+        "Underdog 8.5"
+      ],
+      "postedAt": "2026-12-30T19:00:19.828000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 8.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "Sleeper",
+          "line": 7.5,
+          "url": "https://sleeper.com/",
+          "picked": false
+        },
+        {
+          "name": "Splash",
+          "line": 7.5,
+          "url": "https://splashsports.com/",
+          "picked": false
+        }
+      ],
+      "form": null
     }
   ]
 }

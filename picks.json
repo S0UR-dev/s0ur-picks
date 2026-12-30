@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:56:03.681Z",
+  "updatedAt": "2026-12-30T14:49:59.545Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 197,
@@ -629,6 +629,363 @@
         "hits": 3,
         "n": 5,
         "avg": 1.6
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "Tanner Jeannot",
+      "side": "UNDER",
+      "line": 3,
+      "stat": "Hits",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 63,
+      "needsPct": 54.2,
+      "opponent": "EDM",
+      "otherLines": [
+        "PrizePicks 3",
+        "Sleeper 2.5"
+      ],
+      "postedAt": "2026-12-30T14:00:22.615000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 3,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Sleeper",
+          "line": 2.5,
+          "url": "https://sleeper.com/",
+          "picked": false
+        }
+      ],
+      "form": null
+    },
+    {
+      "league": "NHL",
+      "player": "Fraser Minten",
+      "side": "UNDER",
+      "line": 2,
+      "stat": "Hits",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 63,
+      "needsPct": 54.2,
+      "opponent": "EDM",
+      "otherLines": [
+        "PrizePicks 2",
+        "Sleeper 1.5"
+      ],
+      "postedAt": "2026-12-30T14:00:22.615000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 2,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Sleeper",
+          "line": 1.5,
+          "url": "https://sleeper.com/",
+          "picked": false
+        }
+      ],
+      "form": null
+    },
+    {
+      "league": "NHL",
+      "player": "Matt Roy",
+      "side": "OVER",
+      "line": 1.5,
+      "stat": "Hits",
+      "book": "Sleeper",
+      "confidence": "HIGH",
+      "winPct": 63,
+      "needsPct": 54.3,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 2",
+        "Sleeper 1.5"
+      ],
+      "postedAt": "2026-12-30T14:00:22.615000+00:00",
+      "sites": [
+        {
+          "name": "Sleeper",
+          "line": 1.5,
+          "url": "https://sleeper.com/",
+          "picked": true
+        },
+        {
+          "name": "PrizePicks",
+          "line": 2,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": null
+    },
+    {
+      "league": "NHL",
+      "player": "Erik Haula",
+      "side": "UNDER",
+      "line": 2,
+      "stat": "Hits",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 62,
+      "needsPct": 54.2,
+      "opponent": "TOR",
+      "otherLines": [
+        "PrizePicks 2",
+        "Sleeper 1.5"
+      ],
+      "postedAt": "2026-12-30T14:00:22.615000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 2,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Sleeper",
+          "line": 1.5,
+          "url": "https://sleeper.com/",
+          "picked": false
+        }
+      ],
+      "form": null
+    },
+    {
+      "league": "NHL",
+      "player": "Niko Mikkola",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "BUF",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-30T14:00:22.615000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 0.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-29",
+            "vs": "vs NSH",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-26",
+            "vs": "vs TB",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-22",
+            "vs": "vs STL",
+            "value": -1,
+            "hit": true
+          },
+          {
+            "date": "2026-12-19",
+            "vs": "vs CGY",
+            "value": 2,
+            "hit": false
+          },
+          {
+            "date": "2026-12-16",
+            "vs": "@ BOS",
+            "value": 0,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 0.4
+      }
+    },
+    {
+      "league": "NHL",
+      "player": "Erik Gustafsson",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 61,
+      "needsPct": 54.2,
+      "opponent": "TOR",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-30T14:00:22.615000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 0.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-29",
+            "vs": "@ VAN",
+            "value": -1,
+            "hit": true
+          },
+          {
+            "date": "2026-12-27",
+            "vs": "vs UTA",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-23",
+            "vs": "@ MIN",
+            "value": 2,
+            "hit": false
+          },
+          {
+            "date": "2026-12-20",
+            "vs": "@ BUF",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-20",
+            "vs": "@ CBJ",
+            "value": -2,
+            "hit": true
+          }
+        ],
+        "hits": 2,
+        "n": 5,
+        "avg": 0.2
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "James Cook",
+      "side": "OVER",
+      "line": 0.5,
+      "stat": "Rush+Rec TDs",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 66,
+      "needsPct": 60.1,
+      "opponent": "MIA",
+      "otherLines": [
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-30T14:00:22.615000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        }
+      ],
+      "form": null
+    },
+    {
+      "league": "NHL",
+      "player": "Seth Jones",
+      "side": "UNDER",
+      "line": 0.5,
+      "stat": "Plus/minus",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 60,
+      "needsPct": 54.2,
+      "opponent": "BUF",
+      "otherLines": [
+        "PrizePicks 0.5",
+        "Underdog 0.5"
+      ],
+      "postedAt": "2026-12-30T14:00:22.615000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 0.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-29",
+            "vs": "vs NSH",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-26",
+            "vs": "vs TB",
+            "value": 0,
+            "hit": true
+          },
+          {
+            "date": "2026-12-22",
+            "vs": "vs STL",
+            "value": -2,
+            "hit": true
+          },
+          {
+            "date": "2026-12-19",
+            "vs": "vs CGY",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-16",
+            "vs": "@ BOS",
+            "value": -1,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": -0.2
       }
     }
   ]

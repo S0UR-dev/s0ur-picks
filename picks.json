@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:36:58.981Z",
+  "updatedAt": "2026-12-31T13:56:53.467Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 209,
@@ -8,491 +8,6 @@
     "units": "+12.6u"
   },
   "moneyline": [
-    {
-      "league": "NBA",
-      "team": "Oklahoma City Thunder",
-      "opponent": "Milwaukee Bucks",
-      "winPct": 84,
-      "time": null,
-      "gameAt": "2026-12-30T01:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 85,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 85,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 84.5,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-29T15:00:09.682000+00:00",
-      "form": {
-        "team": [
-          "W",
-          "W",
-          "W",
-          "W",
-          "L"
-        ],
-        "opponent": [
-          "L",
-          "L",
-          "L",
-          "L",
-          "L"
-        ]
-      }
-    },
-    {
-      "league": "CFB",
-      "team": "South Carolina Gamecocks",
-      "opponent": "East Carolina Pirates",
-      "winPct": 84,
-      "time": null,
-      "gameAt": "2026-12-29T19:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 85,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 85,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-29T15:00:09.682000+00:00",
-      "form": {
-        "team": [
-          "W",
-          "L",
-          "L",
-          "L",
-          "W"
-        ],
-        "opponent": [
-          "L",
-          "L",
-          "W",
-          "W",
-          "W"
-        ]
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Philadelphia 76ers",
-      "opponent": "Sacramento Kings",
-      "winPct": 77,
-      "time": null,
-      "gameAt": "2026-12-30T03:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 78,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 78,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 77,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-29T15:00:09.682000+00:00",
-      "form": {
-        "team": [
-          "W",
-          "W",
-          "W",
-          "L",
-          "L"
-        ],
-        "opponent": [
-          "L",
-          "L",
-          "L",
-          "L",
-          "L"
-        ]
-      }
-    },
-    {
-      "league": "SOC",
-      "team": "Middlesbrough",
-      "opponent": "Bolton Wanderers",
-      "winPct": 68,
-      "time": null,
-      "gameAt": "2026-12-29T19:45:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 69,
-          "best": false,
-          "url": "https://polymarket.com?via=yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-29T15:00:09.682000+00:00",
-      "form": {
-        "team": [
-          "W",
-          "L",
-          "W",
-          "W",
-          "W"
-        ],
-        "opponent": [
-          "L",
-          "W",
-          "L",
-          "W",
-          "W"
-        ]
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Colorado Avalanche",
-      "opponent": "St. Louis Blues",
-      "winPct": 66,
-      "time": null,
-      "gameAt": "2026-12-30T02:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 67,
-          "best": false,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 66,
-          "best": true,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 66,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-29T15:00:09.682000+00:00",
-      "form": {
-        "team": [
-          "W",
-          "L",
-          "W",
-          "L",
-          "W"
-        ],
-        "opponent": [
-          "L",
-          "L",
-          "W",
-          "W",
-          "W"
-        ]
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Carolina Hurricanes",
-      "opponent": "Pittsburgh Penguins",
-      "winPct": 68,
-      "time": null,
-      "gameAt": "2026-12-30T00:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 68.1,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 69,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 68,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-29T15:00:09.682000+00:00",
-      "form": {
-        "team": [
-          "W",
-          "W",
-          "W",
-          "L",
-          "W"
-        ],
-        "opponent": [
-          "L",
-          "L",
-          "L",
-          "W",
-          "L"
-        ]
-      }
-    },
-    {
-      "league": "CBB",
-      "team": "Ucla Bruins",
-      "opponent": "San Diego State Aztecs",
-      "winPct": 81,
-      "time": null,
-      "gameAt": "2026-12-30T03:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket US",
-          "cents": 81,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-29T21:00:12.251000+00:00",
-      "form": {
-        "team": [
-          "W",
-          "W",
-          "W",
-          "W",
-          "W"
-        ],
-        "opponent": [
-          "L",
-          "W",
-          "W",
-          "W",
-          "W"
-        ]
-      }
-    },
-    {
-      "league": "CBB",
-      "team": "Miami Hurricanes",
-      "opponent": "NC State Wolfpack",
-      "winPct": 79,
-      "time": null,
-      "gameAt": "2026-12-30T01:00:00.000Z",
-      "prices": [],
-      "postedAt": "2026-12-29T21:00:12.251000+00:00",
-      "form": {
-        "team": [
-          "W",
-          "W",
-          "W",
-          "L",
-          "W"
-        ],
-        "opponent": [
-          "L",
-          "W",
-          "L",
-          "L",
-          "W"
-        ]
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Indiana Pacers",
-      "opponent": "LA Clippers",
-      "winPct": 76,
-      "time": null,
-      "gameAt": "2026-12-30T00:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 77,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 77,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 76.3,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-29T21:00:12.251000+00:00",
-      "form": {
-        "team": [
-          "W",
-          "L",
-          "W",
-          "W",
-          "L"
-        ],
-        "opponent": [
-          "L",
-          "L",
-          "L",
-          "W",
-          "L"
-        ]
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Portland Trail Blazers",
-      "opponent": "Brooklyn Nets",
-      "winPct": 76,
-      "time": null,
-      "gameAt": "2026-12-30T03:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 77,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 77,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 76.7,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-29T21:00:12.251000+00:00",
-      "form": {
-        "team": [
-          "W",
-          "L",
-          "L",
-          "L",
-          "L"
-        ],
-        "opponent": [
-          "L",
-          "L",
-          "W",
-          "L",
-          "W"
-        ]
-      }
-    },
-    {
-      "league": "CFB",
-      "team": "Oregon Ducks",
-      "opponent": "Houston Cougars",
-      "winPct": 67,
-      "time": null,
-      "gameAt": "2026-12-30T02:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 67,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 67,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-29T21:00:12.251000+00:00",
-      "form": {
-        "team": [
-          "W",
-          "L",
-          "W",
-          "W",
-          "W"
-        ],
-        "opponent": [
-          "L",
-          "W",
-          "W",
-          "L",
-          "W"
-        ]
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Vegas Golden Knights",
-      "opponent": "Chicago Blackhawks",
-      "winPct": 61,
-      "time": null,
-      "gameAt": "2026-12-30T01:00:00.000Z",
-      "prices": [
-        {
-          "venue": "Polymarket",
-          "cents": 60.9,
-          "best": true,
-          "url": "https://polymarket.com?via=yuhgo"
-        },
-        {
-          "venue": "Kalshi",
-          "cents": 62,
-          "best": false,
-          "url": "https://kalshi.com/t/c62uf1c4"
-        },
-        {
-          "venue": "Polymarket US",
-          "cents": 61,
-          "best": false,
-          "url": "https://polymarket.us/join/yuhgo"
-        }
-      ],
-      "postedAt": "2026-12-29T21:00:12.251000+00:00",
-      "form": {
-        "team": [
-          "W",
-          "L",
-          "L",
-          "L",
-          "W"
-        ],
-        "opponent": [
-          "L",
-          "W",
-          "L",
-          "W",
-          "L"
-        ]
-      }
-    },
     {
       "league": "NBA",
       "team": "Detroit Pistons",
@@ -525,9 +40,9 @@
         "team": [
           "W",
           "W",
-          "L",
           "W",
-          "L"
+          "L",
+          "W"
         ],
         "opponent": [
           "L",
@@ -577,8 +92,8 @@
         "opponent": [
           "L",
           "L",
-          "W",
           "L",
+          "W",
           "L"
         ]
       }
@@ -616,12 +131,12 @@
           "W",
           "W",
           "W",
-          "L",
+          "W",
           "L"
         ],
         "opponent": [
-          "W",
           "L",
+          "W",
           "L",
           "L",
           "L"
@@ -713,13 +228,13 @@
           "W",
           "W",
           "W",
-          "L",
+          "W",
           "L"
         ],
         "opponent": [
-          "W",
           "L",
           "W",
+          "L",
           "W",
           "W"
         ]
@@ -744,16 +259,16 @@
       "form": {
         "team": [
           "W",
-          "L",
           "W",
           "L",
+          "W",
           "L"
         ],
         "opponent": [
           "L",
-          "W",
           "L",
           "W",
+          "L",
           "W"
         ]
       }
@@ -776,17 +291,17 @@
       "postedAt": "2026-12-30T21:00:16.922000+00:00",
       "form": {
         "team": [
+          "W",
           "L",
           "W",
           "L",
-          "L",
-          "W"
+          "L"
         ],
         "opponent": [
+          "L",
           "W",
           "W",
           "L",
-          "W",
           "W"
         ]
       }
@@ -823,14 +338,14 @@
         "team": [
           "L",
           "L",
-          "W",
           "L",
-          "W"
+          "W",
+          "L"
         ],
         "opponent": [
-          "L",
           "W",
           "L",
+          "W",
           "L",
           "L"
         ]
@@ -867,17 +382,17 @@
       "form": {
         "team": [
           "W",
+          "W",
           "L",
           "L",
-          "L",
-          "W"
+          "L"
         ],
         "opponent": [
           "L",
-          "W",
           "L",
           "W",
-          "L"
+          "L",
+          "W"
         ]
       }
     },
@@ -913,13 +428,13 @@
         "team": [
           "W",
           "W",
-          "L",
           "W",
-          "L"
+          "L",
+          "W"
         ],
         "opponent": [
           "L",
-          "W",
+          "L",
           "W",
           "W",
           "W"
@@ -956,16 +471,16 @@
       "postedAt": "2026-12-30T21:00:16.922000+00:00",
       "form": {
         "team": [
-          "L",
           "W",
+          "L",
           "W",
           "W",
           "W"
         ],
         "opponent": [
-          "W",
-          "W",
           "L",
+          "W",
+          "W",
           "L",
           "L"
         ]
@@ -973,142 +488,6 @@
     }
   ],
   "props": [
-    {
-      "league": "NHL",
-      "player": "Vladislav Gavrikov",
-      "side": "UNDER",
-      "line": 0.5,
-      "stat": "Plus/minus",
-      "book": "PrizePicks",
-      "confidence": "HIGH",
-      "winPct": 61,
-      "needsPct": 54.2,
-      "opponent": "DET",
-      "otherLines": [
-        "PrizePicks 0.5",
-        "Underdog 0.5"
-      ],
-      "postedAt": "2026-12-29T14:00:22.589000+00:00",
-      "sites": [
-        {
-          "name": "PrizePicks",
-          "line": 0.5,
-          "url": "https://app.prizepicks.com/",
-          "picked": true
-        },
-        {
-          "name": "Underdog",
-          "line": 0.5,
-          "url": "https://underdogfantasy.com/pick-em/higher-lower",
-          "picked": false
-        }
-      ],
-      "form": {
-        "games": [
-          {
-            "date": "2026-12-30",
-            "vs": "vs DET",
-            "value": 1,
-            "hit": false
-          },
-          {
-            "date": "2026-12-27",
-            "vs": "@ STL",
-            "value": -1,
-            "hit": true
-          },
-          {
-            "date": "2026-12-23",
-            "vs": "vs NJ",
-            "value": -1,
-            "hit": true
-          },
-          {
-            "date": "2026-12-21",
-            "vs": "@ NYI",
-            "value": 0,
-            "hit": true
-          },
-          {
-            "date": "2026-12-19",
-            "vs": "vs NSH",
-            "value": 0,
-            "hit": true
-          }
-        ],
-        "hits": 4,
-        "n": 5,
-        "avg": -0.2
-      }
-    },
-    {
-      "league": "CFB",
-      "player": "Duke Clark",
-      "side": "UNDER",
-      "line": 2.5,
-      "stat": "Receptions",
-      "book": "Underdog",
-      "confidence": "HIGH",
-      "winPct": 73,
-      "needsPct": 60.7,
-      "opponent": null,
-      "otherLines": [
-        "PrizePicks 1.5",
-        "Underdog 2.5"
-      ],
-      "postedAt": "2026-12-29T19:00:17.864000+00:00",
-      "sites": [
-        {
-          "name": "Underdog",
-          "line": 2.5,
-          "url": "https://underdogfantasy.com/pick-em/higher-lower",
-          "picked": true
-        },
-        {
-          "name": "PrizePicks",
-          "line": 1.5,
-          "url": "https://app.prizepicks.com/",
-          "picked": false
-        }
-      ],
-      "form": {
-        "games": [
-          {
-            "date": "2026-11-27",
-            "vs": "@ FSU",
-            "value": 0,
-            "hit": true
-          },
-          {
-            "date": "2026-11-21",
-            "vs": "vs VAN",
-            "value": 3,
-            "hit": false
-          },
-          {
-            "date": "2026-11-14",
-            "vs": "@ UK",
-            "value": 1,
-            "hit": true
-          },
-          {
-            "date": "2026-11-08",
-            "vs": "vs OU",
-            "value": 4,
-            "hit": false
-          },
-          {
-            "date": "2026-10-10",
-            "vs": "vs SC",
-            "value": 0,
-            "hit": true
-          }
-        ],
-        "hits": 3,
-        "n": 5,
-        "avg": 1.6
-      }
-    },
     {
       "league": "NHL",
       "player": "Tanner Jeannot",
@@ -1270,6 +649,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-31",
+            "vs": "vs BUF",
+            "value": 1,
+            "hit": false
+          },
+          {
             "date": "2026-12-29",
             "vs": "vs NSH",
             "value": 1,
@@ -1292,17 +677,11 @@
             "vs": "vs CGY",
             "value": 2,
             "hit": false
-          },
-          {
-            "date": "2026-12-16",
-            "vs": "@ BOS",
-            "value": 0,
-            "hit": true
           }
         ],
-        "hits": 3,
+        "hits": 2,
         "n": 5,
-        "avg": 0.4
+        "avg": 0.6
       }
     },
     {
@@ -1338,6 +717,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-31",
+            "vs": "vs TOR",
+            "value": 0,
+            "hit": true
+          },
+          {
             "date": "2026-12-29",
             "vs": "@ VAN",
             "value": -1,
@@ -1360,17 +745,11 @@
             "vs": "@ BUF",
             "value": 1,
             "hit": false
-          },
-          {
-            "date": "2026-12-20",
-            "vs": "@ CBJ",
-            "value": -2,
-            "hit": true
           }
         ],
         "hits": 2,
         "n": 5,
-        "avg": 0.2
+        "avg": 0.6
       }
     },
     {
@@ -1431,6 +810,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-31",
+            "vs": "vs BUF",
+            "value": 0,
+            "hit": true
+          },
+          {
             "date": "2026-12-29",
             "vs": "vs NSH",
             "value": 1,
@@ -1453,17 +838,11 @@
             "vs": "vs CGY",
             "value": 1,
             "hit": false
-          },
-          {
-            "date": "2026-12-16",
-            "vs": "@ BOS",
-            "value": -1,
-            "hit": true
           }
         ],
         "hits": 3,
         "n": 5,
-        "avg": -0.2
+        "avg": 0
       }
     },
     {
@@ -1498,6 +877,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-30",
+            "vs": "@ IPS",
+            "value": 3,
+            "hit": true
+          },
+          {
             "date": "2026-12-27",
             "vs": "@ COV",
             "value": 4,
@@ -1520,17 +905,11 @@
             "vs": "vs LIV",
             "value": 1,
             "hit": false
-          },
-          {
-            "date": "2026-12-02",
-            "vs": "vs CRY",
-            "value": 2,
-            "hit": true
           }
         ],
         "hits": 3,
         "n": 5,
-        "avg": 2
+        "avg": 2.2
       }
     },
     {
@@ -1566,6 +945,12 @@
       "form": {
         "games": [
           {
+            "date": "2026-12-30",
+            "vs": "vs SJU",
+            "value": 12,
+            "hit": true
+          },
+          {
             "date": "2026-12-22",
             "vs": "@ VILL",
             "value": 6,
@@ -1588,17 +973,11 @@
             "vs": "vs FAIR",
             "value": 7,
             "hit": false
-          },
-          {
-            "date": "2026-12-05",
-            "vs": "@ URI",
-            "value": 8,
-            "hit": false
           }
         ],
-        "hits": 2,
+        "hits": 3,
         "n": 5,
-        "avg": 8.8
+        "avg": 9.6
       }
     },
     {

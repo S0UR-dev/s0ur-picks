@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T14:50:16.706Z",
+  "updatedAt": "2026-12-31T15:45:13.635Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 209,
-    "losses": 67,
+    "wins": 220,
+    "losses": 68,
     "pct": 76,
-    "units": "+12.6u"
+    "units": "+16.4u"
   },
   "moneyline": [
     {
@@ -482,6 +482,210 @@
           "W",
           "W",
           "L",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Los Angeles Lakers",
+      "opponent": "New Orleans Pelicans",
+      "winPct": 86,
+      "time": null,
+      "gameAt": "2027-01-01T01:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket US",
+          "cents": 84.4,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-31T15:01:56.901000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Atlanta Hawks",
+      "opponent": "Milwaukee Bucks",
+      "winPct": 80,
+      "time": null,
+      "gameAt": "2026-12-31T20:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket US",
+          "cents": 80.3,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-31T15:01:56.901000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Carolina Hurricanes",
+      "opponent": "Detroit Red Wings",
+      "winPct": 72,
+      "time": null,
+      "gameAt": "2026-12-31T19:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket US",
+          "cents": 73,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-31T15:01:56.901000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Cincinnati Bengals",
+      "opponent": "Baltimore Ravens",
+      "winPct": 85,
+      "time": null,
+      "gameAt": "2027-01-01T01:15:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket US",
+          "cents": 84,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-31T15:01:56.901000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "D",
+          "L",
+          "L",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "CFB",
+      "team": "Ucla Bruins",
+      "opponent": "SMU Mustangs",
+      "winPct": 77,
+      "time": null,
+      "gameAt": "2026-12-31T19:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 78,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 78,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-31T15:01:56.901000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Ottawa Senators",
+      "opponent": "Pittsburgh Penguins",
+      "winPct": 65,
+      "time": null,
+      "gameAt": "2026-12-31T19:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket US",
+          "cents": 65,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2026-12-31T15:01:56.901000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "L",
+          "W",
           "L"
         ]
       }

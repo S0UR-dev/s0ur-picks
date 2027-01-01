@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T14:47:21.175Z",
+  "updatedAt": "2027-01-01T15:46:27.866Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 220,
-    "losses": 68,
-    "pct": 76,
-    "units": "+16.4u"
+    "wins": 231,
+    "losses": 69,
+    "pct": 77,
+    "units": "+19.3u"
   },
   "moneyline": [
     {
@@ -448,6 +448,225 @@
           "L",
           "L",
           "L",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "San Antonio Spurs",
+      "opponent": "Washington Wizards",
+      "winPct": 86,
+      "time": null,
+      "gameAt": "2027-01-01T22:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 86,
+          "best": false,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 87,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 84.1,
+          "best": true,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2027-01-01T15:00:24.549000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Boston Celtics",
+      "opponent": "Utah Jazz",
+      "winPct": 77,
+      "time": null,
+      "gameAt": "2027-01-02T02:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 77,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 78,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 76.8,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2027-01-01T15:00:24.549000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Minnesota Wild",
+      "opponent": "Pittsburgh Penguins",
+      "winPct": 68,
+      "time": null,
+      "gameAt": "2027-01-01T23:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 68.1,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 68.1,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 68,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2027-01-01T15:00:24.549000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "CFB",
+      "team": "Notre Dame Fighting Irish",
+      "opponent": "Iowa Hawkeyes",
+      "winPct": 78,
+      "time": null,
+      "gameAt": "2027-01-01T17:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 79,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 78,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2027-01-01T15:00:24.549000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Boston Bruins",
+      "opponent": "Chicago Blackhawks",
+      "winPct": 56,
+      "time": null,
+      "gameAt": "2027-01-01T20:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 57.1,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 57.1,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 57,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2027-01-01T15:00:24.549000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "W",
+          "W",
+          "L",
+          "L"
+        ],
+        "opponent": [
+          "L",
+          "W",
+          "L",
+          "W",
           "L"
         ]
       }

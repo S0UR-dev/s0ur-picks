@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:53:48.562Z",
+  "updatedAt": "2027-01-01T14:47:21.175Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 220,
@@ -453,5 +453,549 @@
       }
     }
   ],
-  "props": []
+  "props": [
+    {
+      "league": "NFL",
+      "player": "Kirk Cousins",
+      "side": "OVER",
+      "line": 0.5,
+      "stat": "Rush yards",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 58,
+      "needsPct": 43.5,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 1.5"
+      ],
+      "postedAt": "2027-01-01T14:00:57.979000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 0.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "PrizePicks",
+          "line": 1.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-27",
+            "vs": "vs WSH",
+            "value": 1,
+            "hit": true
+          },
+          {
+            "date": "2026-12-21",
+            "vs": "vs DET",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-12-11",
+            "vs": "@ NE",
+            "value": -1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "vs CAR",
+            "value": 4,
+            "hit": true
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "vs ATL",
+            "value": -2,
+            "hit": false
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 1
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Woody Marks",
+      "side": "OVER",
+      "line": 3,
+      "stat": "Targets",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 64,
+      "needsPct": 54.2,
+      "opponent": "GB",
+      "otherLines": [
+        "PrizePicks 3",
+        "Underdog 3.5"
+      ],
+      "postedAt": "2027-01-01T14:00:57.979000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 3,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 3.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-25",
+            "vs": "@ PHI",
+            "value": 2,
+            "hit": false
+          },
+          {
+            "date": "2026-12-20",
+            "vs": "vs JAX",
+            "value": 5,
+            "hit": true
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "@ WSH",
+            "value": 5,
+            "hit": true
+          },
+          {
+            "date": "2026-12-07",
+            "vs": "@ PIT",
+            "value": 3,
+            "hit": false
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "vs BAL",
+            "value": 7,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 4.4
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Aaron Jones Sr.",
+      "side": "UNDER",
+      "line": 3.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 59,
+      "needsPct": 49.8,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 3",
+        "Underdog 3.5"
+      ],
+      "postedAt": "2027-01-01T14:00:57.979000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 3.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "PrizePicks",
+          "line": 3,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-27",
+            "vs": "vs WSH",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-12-21",
+            "vs": "vs DET",
+            "value": 5,
+            "hit": false
+          },
+          {
+            "date": "2026-12-11",
+            "vs": "@ NE",
+            "value": 4,
+            "hit": false
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "vs CAR",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "vs ATL",
+            "value": 3,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 3.6
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Tre Tucker",
+      "side": "UNDER",
+      "line": 4.5,
+      "stat": "Targets",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 64,
+      "needsPct": 54.2,
+      "opponent": "ARI",
+      "otherLines": [
+        "PrizePicks 4.5",
+        "Underdog 3.5"
+      ],
+      "postedAt": "2027-01-01T14:00:57.979000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 4.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 3.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-27",
+            "vs": "vs TEN",
+            "value": 2,
+            "hit": true
+          },
+          {
+            "date": "2026-12-20",
+            "vs": "vs DEN",
+            "value": 2,
+            "hit": true
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "vs LAC",
+            "value": 7,
+            "hit": false
+          },
+          {
+            "date": "2026-11-30",
+            "vs": "@ CLE",
+            "value": 2,
+            "hit": true
+          },
+          {
+            "date": "2026-11-22",
+            "vs": "@ DEN",
+            "value": 10,
+            "hit": false
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 4.6
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Josh Jacobs",
+      "side": "UNDER",
+      "line": 3.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 59,
+      "needsPct": 50.3,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 3",
+        "Underdog 3.5"
+      ],
+      "postedAt": "2027-01-01T14:00:57.979000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 3.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "PrizePicks",
+          "line": 3,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-25",
+            "vs": "@ CHI",
+            "value": 4,
+            "hit": false
+          },
+          {
+            "date": "2026-12-20",
+            "vs": "vs MIA",
+            "value": 2,
+            "hit": true
+          },
+          {
+            "date": "2026-12-14",
+            "vs": "vs BUF",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "@ NO",
+            "value": 4,
+            "hit": false
+          },
+          {
+            "date": "2026-11-08",
+            "vs": "@ NE",
+            "value": 0,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 2.6
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Garrett Wilson",
+      "side": "OVER",
+      "line": 7,
+      "stat": "Targets",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 63,
+      "needsPct": 54.2,
+      "opponent": "MIN",
+      "otherLines": [
+        "PrizePicks 7",
+        "Underdog 8.5"
+      ],
+      "postedAt": "2027-01-01T14:00:57.979000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 7,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 8.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-27",
+            "vs": "vs NE",
+            "value": 8,
+            "hit": true
+          },
+          {
+            "date": "2026-12-20",
+            "vs": "@ ARI",
+            "value": 8,
+            "hit": true
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "vs DEN",
+            "value": 8,
+            "hit": true
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "@ MIA",
+            "value": 5,
+            "hit": false
+          },
+          {
+            "date": "2026-11-22",
+            "vs": "@ LAC",
+            "value": 5,
+            "hit": false
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 6.8
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Breece Hall",
+      "side": "OVER",
+      "line": 2.5,
+      "stat": "Targets",
+      "book": "PrizePicks",
+      "confidence": "HIGH",
+      "winPct": 63,
+      "needsPct": 54.2,
+      "opponent": "MIN",
+      "otherLines": [
+        "PrizePicks 2.5",
+        "Underdog 3.5"
+      ],
+      "postedAt": "2027-01-01T14:00:57.979000+00:00",
+      "sites": [
+        {
+          "name": "PrizePicks",
+          "line": 2.5,
+          "url": "https://app.prizepicks.com/",
+          "picked": true
+        },
+        {
+          "name": "Underdog",
+          "line": 3.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-27",
+            "vs": "vs NE",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-12-20",
+            "vs": "@ ARI",
+            "value": 2,
+            "hit": false
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "vs DEN",
+            "value": 7,
+            "hit": true
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "@ MIA",
+            "value": 2,
+            "hit": false
+          },
+          {
+            "date": "2026-11-22",
+            "vs": "@ LAC",
+            "value": 3,
+            "hit": true
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 3.4
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Ollie Gordon II",
+      "side": "UNDER",
+      "line": 4.5,
+      "stat": "Targets",
+      "book": "Underdog",
+      "confidence": "HIGH",
+      "winPct": 75,
+      "needsPct": 66,
+      "opponent": null,
+      "otherLines": [
+        "PrizePicks 3",
+        "Underdog 4.5"
+      ],
+      "postedAt": "2027-01-01T14:00:57.979000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 4.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        },
+        {
+          "name": "PrizePicks",
+          "line": 3,
+          "url": "https://app.prizepicks.com/",
+          "picked": false
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-27",
+            "vs": "vs LAC",
+            "value": 4,
+            "hit": true
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "@ DEN",
+            "value": 2,
+            "hit": true
+          },
+          {
+            "date": "2026-11-29",
+            "vs": "vs NYJ",
+            "value": 7,
+            "hit": false
+          },
+          {
+            "date": "2026-11-22",
+            "vs": "@ BUF",
+            "value": 3,
+            "hit": true
+          },
+          {
+            "date": "2026-11-15",
+            "vs": "@ IND",
+            "value": 5,
+            "hit": false
+          }
+        ],
+        "hits": 3,
+        "n": 5,
+        "avg": 4.2
+      }
+    }
+  ]
 }

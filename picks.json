@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:42:53.182Z",
+  "updatedAt": "2027-01-02T14:32:13.362Z",
   "source": "Krypt Scout picks bot",
   "record": {
     "wins": 232,
@@ -1506,6 +1506,67 @@
         "hits": 1,
         "n": 5,
         "avg": 5
+      }
+    },
+    {
+      "league": "NFL",
+      "player": "Bo Nix",
+      "side": "OVER",
+      "line": 2.5,
+      "stat": "Rush attempts",
+      "book": "Underdog",
+      "confidence": "MEDIUM",
+      "winPct": 66,
+      "needsPct": 59.4,
+      "opponent": null,
+      "otherLines": [
+        "Underdog 2.5"
+      ],
+      "postedAt": "2027-01-02T14:00:34.590000+00:00",
+      "sites": [
+        {
+          "name": "Underdog",
+          "line": 2.5,
+          "url": "https://underdogfantasy.com/pick-em/higher-lower",
+          "picked": true
+        }
+      ],
+      "form": {
+        "games": [
+          {
+            "date": "2026-12-25",
+            "vs": "vs BUF",
+            "value": 1,
+            "hit": false
+          },
+          {
+            "date": "2026-12-20",
+            "vs": "@ LV",
+            "value": 4,
+            "hit": true
+          },
+          {
+            "date": "2026-12-13",
+            "vs": "@ NYJ",
+            "value": 5,
+            "hit": true
+          },
+          {
+            "date": "2026-12-06",
+            "vs": "vs MIA",
+            "value": 2,
+            "hit": false
+          },
+          {
+            "date": "2026-11-27",
+            "vs": "@ PIT",
+            "value": 1,
+            "hit": false
+          }
+        ],
+        "hits": 2,
+        "n": 5,
+        "avg": 2.6
       }
     }
   ]

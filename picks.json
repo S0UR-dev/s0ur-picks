@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-02T14:32:13.362Z",
+  "updatedAt": "2027-01-02T15:05:59.585Z",
   "source": "Krypt Scout picks bot",
   "record": {
-    "wins": 232,
-    "losses": 69,
+    "wins": 240,
+    "losses": 71,
     "pct": 77,
-    "units": "+19.5u"
+    "units": "+20.3u"
   },
   "moneyline": [
     {
@@ -418,6 +418,251 @@
       ],
       "postedAt": "2027-01-01T21:00:26.291000+00:00",
       "form": null
+    },
+    {
+      "league": "NBA",
+      "team": "Oklahoma City Thunder",
+      "opponent": "Utah Jazz",
+      "winPct": 84,
+      "time": null,
+      "gameAt": "2027-01-03T01:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 85,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 85,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 84.4,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2027-01-02T15:00:18.211000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Carolina Hurricanes",
+      "opponent": "Nashville Predators",
+      "winPct": 77,
+      "time": null,
+      "gameAt": "2027-01-03T00:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 78,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 78,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 78,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2027-01-02T15:00:18.211000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "L"
+        ],
+        "opponent": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Jacksonville Jaguars",
+      "opponent": "Washington Commanders",
+      "winPct": 73,
+      "time": null,
+      "gameAt": "2027-01-02T21:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 74,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 74,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 73,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2027-01-02T15:00:18.211000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Utah Mammoth",
+      "opponent": "Vancouver Canucks",
+      "winPct": 75,
+      "time": null,
+      "gameAt": "2027-01-03T03:00:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 76,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Kalshi",
+          "cents": 76,
+          "best": false,
+          "url": "https://kalshi.com/t/c62uf1c4"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 75,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2027-01-02T15:00:18.211000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "L"
+        ],
+        "opponent": [
+          "W",
+          "L",
+          "L",
+          "W",
+          "L"
+        ]
+      }
+    },
+    {
+      "league": "CFB",
+      "team": "North Dakota State Bison",
+      "opponent": "Ohio Bobcats",
+      "winPct": 77,
+      "time": null,
+      "gameAt": "2027-01-02T21:30:00.000Z",
+      "prices": [
+        {
+          "venue": "Polymarket",
+          "cents": 78,
+          "best": true,
+          "url": "https://polymarket.com?via=yuhgo"
+        },
+        {
+          "venue": "Polymarket US",
+          "cents": 77.5,
+          "best": false,
+          "url": "https://polymarket.us/join/yuhgo"
+        }
+      ],
+      "postedAt": "2027-01-02T15:00:18.211000+00:00",
+      "form": {
+        "team": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "W"
+        ]
+      }
+    },
+    {
+      "league": "SOC",
+      "team": "Barcelona",
+      "opponent": "Espanyol",
+      "winPct": 83,
+      "time": null,
+      "gameAt": "2027-01-02T20:00:00.000Z",
+      "prices": [],
+      "postedAt": "2027-01-02T15:00:18.211000+00:00",
+      "form": {
+        "team": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "opponent": [
+          "W",
+          "D",
+          "D",
+          "D",
+          "W"
+        ]
+      }
     }
   ],
   "props": [
